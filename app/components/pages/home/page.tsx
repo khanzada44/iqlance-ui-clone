@@ -1307,7 +1307,19 @@ export default function Home() {
           </div>
 
         </section>
+
         <section className="mt-5 w-full px-3 sm:px-5 py-10 sm:py-12 max-w-7xl mx-auto">
+           <h2 className="text-4xl font-bold text-center">
+              Frequently Asked Questions
+            </h2>
+
+            <p className="mt-5 text-center text-[17px] text-black w-full mx-auto">
+              Have questions about working with DevApp Grid? Here are some quick answers to help you understand our
+              development process, services, and how we can support your project. Still have questions? Reach out
+              to our team and we’ll be happy to discuss your requirements. To understand how to choose a
+              software development company, evaluate technical expertise, relevant portfolio work,
+              communication, security, development process, scalability, and support.
+            </p>
           <div className="mt-12 space-y-4">
             {faqs_home_data.map((faq, index) => {
               const isOpen = open === index;
