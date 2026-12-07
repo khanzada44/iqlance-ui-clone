@@ -174,17 +174,16 @@ export default function Home() {
             <div className="relative z-10 mx-auto w-[92%] min-h-155 flex items-center">
               <div className="w-full lg:w-[58%] xl:w-[55%] py-16 lg:py-20">
                 <p className="text-white/90 text-sm sm:text-base md:text-lg font-medium mb-3">
-                  Got a Big Idea? Let&apos;s Build It Into Something Real.
+                  A premium Mobile App Development Company in Los Angeles that covers the full development cycle.
                 </p>
                 <h1 className="max-w-3xl text-3xl sm:text-4xl md:text-5xl lg:text-[52px] xl:text-[58px] font-bold italic leading-[1.08] mb-5 text-white">
                   DevApp Grid - Mobile App Development Company
                 </h1>
                 <p className="max-w-1xl text-white/80 text-sm sm:text-base md:text-lg leading-relaxed">
-                  Every great business starts with an idea. We help you turn
-                  yours into a digital product that actually works. Our team of
-                  developers, designers, and tech strategists builds secure,
-                  high-performing solutions shaped around your goals. Explore
-                  our work and contact us today!
+                  DevApp Grid is one of the top mobile app development companies
+                  in Los Angeles for those who need it done right. We have a team
+                  experienced in cloud, full stack, mobile, custom software, and
+                  tech engineering from kickoff through launch rollout.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-7">
                   <Link href="/contact-us">
@@ -433,11 +432,10 @@ export default function Home() {
                 </p>
 
                 <p className="mt-5 sm:mt-6 text-black  leading-7 sm:leading-8 text-base sm:text-lg">
-                  Have an App or Software Idea? Let's Figure Out the Smartest Way
-                  to Build It. Book a free strategy call with our US-based IT
-                  specialist to walk through your idea, technical requirements,
-                  budget expectations, and the smartest path to bring your product
-                  to market.
+                  With more than 9 years of experience, DevApp Grid has helped
+                  businesses build, modernize, and scale technology platforms across
+                  AI, data, cloud, software engineering, and app development. Then
+                  what are you waiting for? Book a free call and scale your business.
                 </p>
 
                 <div className="mt-6 sm:mt-8 flex justify-center lg:justify-start">
@@ -491,12 +489,11 @@ export default function Home() {
             </h2>
 
             <p className="mt-4 sm:mt-6 w-full text-sm sm:text-base md:text-lg text-black leading-5 sm:leading-9">
-              Great technology doesn't happen by accident. It's built by people
-              who know exactly what they're doing. Whether you're launching a
-              brand-new product, giving an outdated platform a fresh lease on
-              life, or simply need extra hands on deck to scale your tech team,
-              we bring the engineering muscle to push your project across the
-              finish line.
+              DevApp Grid brings all the capabilities under one roof to save you
+              from the hassle. As a leading custom software company in Los Angeles,
+              covering backend systems, MVPs, AI development, and mobile apps across
+              all the industries. We&apos;re one strong team, not a chain of
+              subcontractors. Our further ranges are listed below:
             </p>
           </div>
         </div>
@@ -647,14 +644,14 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-6 sm:gap-8 text-center lg:text-left">
             <div>
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-black leading-tight">
-                See How We Turn Your Idea
+                See how our team captures your concept
                 <br className="hidden sm:block" />
                 Into an Innovative Product
               </h2>
 
               <p className="mt-4 sm:mt-5 text-black text-base sm:text-lg leading-6 max-w-xl mx-auto lg:mx-0">
-                Our portfolio speaks for itself. It reflects the experience and expertise that businesses across
-                the USA rely on when choosing a trusted software and app development company.
+                Our portfolio is self-explanatory. When choosing a trustworthy software and app development
+                company, businesses in the USA rely on such expertise and proficiency.
               </p>
             </div>
 
@@ -675,7 +672,7 @@ export default function Home() {
 
         <div className="w-full text-center pt-2 mt-10 mb-10">
           <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-black leading-tight px-2">
-            The Future Runs on AI, We Help You Build It
+            How DevApp Grid Actually Works
           </h2>
         </div>
 
@@ -695,13 +692,11 @@ export default function Home() {
               <div className="flex items-center p-6 sm:p-8 lg:p-10">
                 <div>
                   <p className="text-base leading-relaxed text-black sm:text-lg md:text-xl">
-                    AI Development Company USA | Building Smarter Digital Products As an agentic AI development
-                    company, we design task-oriented AI workflows that can reason through defined steps, use approved
-                    tools, and keep people in control. Our AI agent development services focus on practical, governed
-                    automation for repeatable business tasks, with clear boundaries and human oversight where needed.
-                    Over a decade in this industry has taught us one thing: great technology is never built by one person.
-                    It takes consultants, designers, engineers, and specialists working as one team, and that's exactly what
-                    we bring to every idea you hand us, no matter how ambitious.
+                    From scratch to the end, every engagement is staffed by senior full-stack, mobile, and cloud
+                    engineers, the same people you scoped with. Quality-Driven Engineering tracks 98.9% on-time
+                    delivery; scope, timeline, and budget remain in line because they are consistently checked.
+                    Integrate engineers into your team, manage a specialized pod, or give us complete control;
+                    it&apos;s your decision, made clear from the start, and not found in the middle of the project.
                   </p>
                 </div>
               </div>
@@ -718,15 +713,16 @@ export default function Home() {
               className="mx-auto mb-4 h-12 w-12 object-contain sm:mb-6 sm:h-16 sm:w-16"
             />
             <h2 className="text-2xl font-bold text-black sm:text-3xl md:text-4xl faq">
-              Ready to Build Something Extraordinary?
+              Dream It. Plan It. Let&apos;s Build It.
             </h2>
 
             {/* DESCRIPTION */}
             <p className="mx-auto mt-4 max-w-3xl text-base text-black sm:mt-5 sm:text-lg faq">
-              Behind every great product is a team that knows how to bring it to
-              life, and that's exactly who you'll get here. Our designers and
-              developers aren't just experienced, they're certified, driven, and
-              genuinely obsessed with getting the details right.
+              Not a random call, not a sales deck, check out our specific thing
+              that keeps your project from going sideways. Our designers and
+              developers aren&apos;t just experienced; they&apos;re certified,
+              driven, and genuinely obsessed with getting the details right. So,
+              don&apos;t let a good idea stay on paper.
             </p>
             <div className="flex justify-center">
               <div className="mt-6 flex w-full max-w-3xl flex-col items-center justify-center gap-3 border border-red-300 px-4 py-4 text-sm sm:mt-8 sm:px-6 sm:py-5 sm:text-base md:flex-row md:text-lg">
@@ -779,14 +775,14 @@ export default function Home() {
 
         <div className="max-w-5xl mx-auto text-center sm:mt-14 px-3 mb-10 mt-20">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-black">
-            Hire Mobile App Developers & Software Development Teams.
+            Hire Our Mobile App Developers &amp; Software Development Teams.
           </h2>
 
           <p className="mt-4 sm:mt-6 text-black  text-sm sm:text-base md:text-lg leading-7 sm:leading-8">
-            Need extra expertise or a dedicated team? Our developers, designers, and QA specialists
-            work seamlessly with your team to deliver reliable iOS app development services, web,
-            software development, and AI solutions. Whether you need one specialist or a complete team, hire dedicated developers USA
-            businesses can rely on for flexible support and scalable development tailored to your goals.
+            We choose the best technology for your particular requirements rather than the one we just
+            happen to work with. One custom software development company, not a network of suppliers,
+            should handle everything from the initial architecture choice to legacy upgrading. Let&apos;s
+            know more about us:
           </p>
         </div>
         <section className="mb-10 max-w-7xl mx-auto px-4">
@@ -839,13 +835,12 @@ export default function Home() {
         </section>
         <div className="px-3 mt-10">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-center mt-10">
-            Our Design & Development Approach
+            Our Easy Development Process
           </h2>
           <p className="max-w-5xl mx-auto text-center text-black mt-5 sm:mt-6 leading-5 sm:leading-8 text-sm sm:text-base font-semibold">
-            Every great digital product starts with a clear strategy, not a line of code. Whether you need
-            mobile app development, custom software, web application development, or an AI-
-            powered solution, our proven process reduces risk, keeps projects on track, and aligns the
-            final product with your business goals.
+            A development timeline cannot be sufficient for a project to be profitable. At any major step,
+            the company must have smart decision-making capability and consistent interaction. This is how
+            we develop your concept from a first call to a functional digital product.
           </p>
         </div>
         <section className="mt-20">
@@ -978,12 +973,12 @@ export default function Home() {
         <section className="w-full px-3 sm:px-5 py-10 sm:py-12 max-w-7xl mx-auto">
           <div className="text-center max-w-x2 mx-auto space-y-2 mt-10 mb-10">
             <h2 className="text-3xl sm:text-3xl md:text-3xl font-extrabold text-gray-900">
-              Why Businesses Trust Us
+              Why Trust DevApp Grid?
             </h2>
             <p className="text-xl text-gray-900">
-              From startups to established enterprises, we help businesses turn ideas into digital solutions
-              that deliver real results. Our team uses modern technology and custom software
-              development to build reliable products, delivered on time and within budget.
+              Need extra expertise or a dedicated team? Our developers, designers, and QA specialists work
+              smoothly and 24/7 with you to deliver authentic iOS app development services, web, software
+              development, and AI solutions.
             </p>
           </div>
         </section>
@@ -1106,10 +1101,9 @@ export default function Home() {
             </h2>
 
             <p className="max-w-6xl mx-auto text-center  mt-4 sm:mt-6 leading-7 sm:leading-8 text-sm sm:text-base">
-              At DevApp Grid, we don't believe in one-size-fits-all solutions. Every industry has its own
-              challenges, so we build technology around what your business actually needs. With hands-on
-              experience across sectors, we deliver high-quality web applications and custom software
-              development solutions designed for real-world requirements.
+              Conventional solutions aren&apos;t what the people at DevApp Grid believe in. As all industries
+              confront conundrum difficulties, we design technologies to meet industry standards. We provide
+              sophisticated web apps and custom software development solutions customized to real-world needs.
 
             </p>
 
@@ -1154,9 +1148,10 @@ export default function Home() {
               </h2>
 
               <p className="text-black text-sm sm:text-base md:text-lg leading-7 sm:leading-8 mt-4 sm:mt-6">
-                Got the next great idea? Let's make it real. Hire top-rated,
-                dedicated developers ready to bring your vision to life
-                risk-free, with a 7-day trial to prove it.
+                Have the next brilliant idea? Let&apos;s make it happen. Engage
+                with our reputable, passionate developers who are ready to execute
+                your vision without taking any risks. Book a 7-day free trial and
+                see the difference yourself.
               </p>
 
               <div className="flex justify-center lg:justify-start mt-8">
@@ -1175,13 +1170,13 @@ export default function Home() {
 
             <div className="bg-red-100 p-6 sm:p-8 md:p-12 text-center lg:text-left">
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold leading-tight">
-                Can't Find the Service You're Looking For?
+                Your Project Needs Something Different? Let&apos;s Discuss It.
               </h2>
 
               <p className="text-black text-sm sm:text-base md:text-lg leading-7 sm:leading-8 mt-4 sm:mt-6">
-                Our portfolio speaks for itself because businesses across the
-                USA trust us as one of the leading software and app development
-                companies in the industry.
+                Outline the project you are working on. Our team can analyze the
+                specifications, talk about potential strategies, and support you in
+                determining the level of expertise required for your project.
               </p>
 
               <div className="flex justify-center lg:justify-start mt-8">
@@ -1204,14 +1199,15 @@ export default function Home() {
             <div className="grid grid-cols-1 lg:grid-cols-2 items-center">
               <div className="px-4 sm:px-8 md:px-14 py-8 sm:py-12 text-center lg:text-left">
                 <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-black mb-4 sm:mb-8">
-                  Who We Work With
+                  Building Technology Alongside Businesses With Big Ambitions.
                 </h2>
 
                 <p className="text-black text-sm sm:text-base md:text-lg leading-7 sm:leading-9 max-w-lg mx-auto lg:mx-0">
-                  We're proud to stand alongside some of the best in the business, including Fortune 500 companies.
-                  Our clients put their trust in us, and we deliver innovation that turns into real, measurable success.
-                  From local startups to global enterprises, we've helped build digital solutions that make an impact
-                  across the world.
+                  Every client comes to us with a different idea, challenge, and vision of success. We value the
+                  opportunity to collaborate with businesses at every stage. From up-and-coming startups to prestigious
+                  corporations, we build the technology that helps them move forward. Our strategy depends on our united
+                  team collaboration, technical problem-solving, and the insight that the best partnerships are formed
+                  with consistent effort and honest, open communication.
                 </p>
               </div>
 
@@ -1242,10 +1238,10 @@ export default function Home() {
             </h2>
 
             <p className="mt-4 sm:mt-5 text-black text-base sm:text-lg faq">
-              Sit down with one of our technical experts and let's turn your
-              idea into reality, no pressure, just a real conversation about
-              what you need. Share your requirements, and we'll take it from
-              there.
+              Grab a seat with one of our technical experts, and collectively
+              take your idea to the next level. There&apos;s no pressure, just a
+              genuine discussion about your needs. Let us know what you need, and
+              we&apos;ll handle it from there.
             </p>
 
             <div className="mt-6 sm:mt-8 border border-red-300 px-4 sm:px-6 py-4 sm:py-5 flex flex-col md:flex-row justify-center items-center gap-3 text-sm sm:text-base md:text-lg">
@@ -1298,14 +1294,13 @@ export default function Home() {
         </section>
         <div className="mt-12 w-full px-3 sm:px-5 py-10 sm:py-12 max-w-7xl mx-auto">
           <h2 className="flex items-center justify-center text-lg sm:text-xl md:text-2xl font-bold text-black leading-tight text-center">
-            Have Something in Mind? Let's Talk.
+            Let&apos;s Talk About What You&apos;re Looking to Build.
           </h2>
           <p className="flex items-center justify-center text-center mt-3 sm:mt-4 text-sm sm:text-base">
-            Take a look at what DevApp Grid brings to the table: our
-            services, our development process, and the proven approach we follow
-            for mobile app and software development. See what our clients have
-            to say about working with us. Then, let's start a conversation and
-            turn your next great idea into reality together.
+            Before consulting with a development team, you don&apos;t need to
+            have every feature planned out. We are ready to hear about your
+            early-stage concept, an existing application that needs improvement,
+            or a full product specification.
           </p>
         </div>
 

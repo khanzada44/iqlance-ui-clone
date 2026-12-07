@@ -24,7 +24,7 @@ export const servicesData = [
     id: 1,
     title: "Hire Mobile App Developers",
     description:
-      "Bring on mobile app developers in the USA who know how to build iOS, Android, and cross-platform apps that don't just look good, they perform. Every solution is scalable, secure, and shaped around what your users actually expect and your business actually needs.",
+      "You have an idea for an app and we have the appropriate people to develop it. Our mobile app developers use Flutter, React Native, iOS, and Android to transform your specifications into a functional application. Bring your ideas to us, and our developers will help you make them a fantastic reality.",
     icon: "/icons/mobile-app-hire-icn.svg",
     button: "Hire Now",
   },
@@ -32,7 +32,7 @@ export const servicesData = [
     id: 2,
     title: "Hire Software Developers",
     description:
-      "You can hire software developers USA businesses can rely on for custom applications, enterprise systems, APIs, and ongoing product development.",
+      "If you need additional help to advance your software project, then contact DevApp Grid. We have various experienced software developers to create unique apps, including APIs, improve the current systems, or create new features. Obtain the technical support your project needs without delaying your plans.",
     icon: "/images/wd-icn.png.webp",
     button: "Hire Now",
   },
@@ -40,7 +40,7 @@ export const servicesData = [
     id: 3,
     title: "Hire AI Developers",
     description:
-      "Tap into real AI expertise to build smarter applications, automate the busywork out of your operations, and put machine learning solutions to work sharpening decisions, elevating customer experiences, and driving efficiency across the board.",
+      "Do you want to grow your business in line with current industry trends? Then employ AI in your business. Our AI developers provide automation solutions, intelligent apps, and personalized AI agents that lessen manual labor and improve daily operations.",
     icon: "/images/ai-ml-offer-Generative-ai.png",
     button: "Hire Now",
   },
@@ -73,17 +73,17 @@ export const servicesData = [
 export const processSteps = [
   {
     id: 1,
-    title: "Understanding Your Requirements",
+    title: "Requirement Analysis",
     description:
-      "We start by getting to know your business, your objectives, your project requirements, your target audience, and the technical hurdles standing in your way. Through open, collaborative conversations, we map out the right technology approach and build a roadmap that supports where you're headed, not just where you are today.",
+      "We start with your business requirements, target audience, and existing systems. Our team discusses the challenges you're trying to solve, identifies technical considerations, and defines the project scope before recommending a development approach.",
     image:
       "/images/solutions/fitness/proces-icon-2.webp",
   },
   {
     id: 2,
-    title: "Design & Prototyping",
+    title: "Strategy, Architecture",
     description:
-      "Our UI/UX designers, solution architects, and technical experts get to work on user-focused designs, system architecture, wireframes, and a solid project plan. Every single feature is mapped out with intention. So the final product feels intuitive, functions seamlessly, and scales without breaking a sweat.",
+      "Once the requirements are clear, we plan the product structure, technical architecture, and user experience. Our designers and solution architects develop wireframes, prototypes, and system plans so you can review the direction before development begins.",
     image:
       "/images/solutions/fitness/proces-icon-2.webp",
   },
@@ -91,7 +91,7 @@ export const processSteps = [
     id: 3,
     title: "Development",
     description:
-      "Once the design is approved, our developers get to work using modern technologies, AI-assisted tools, and agile methods to deliver mobile app development and custom software solutions that are secure, scalable, and high-performing. With regular updates and flexible development, we adapt quickly as your business needs evolve.",
+      "Our developers begin developing the application utilizing technologies appropriate for your project after the plan has been accepted. While keeping you informed of our progress, we focus on core functionality, frontend and backend development, APIs, integrations, and critical security requirements.",
     image:
       "/images/solutions/fitness/proces-icon-3.webp",
   },
@@ -99,23 +99,23 @@ export const processSteps = [
     id: 4,
     title: "Quality Assurance",
     description:
-      "Before anything goes live, our QA team puts it through the wringer, checking functionality, usability, security, compatibility, and performance from every angle. Multiple rounds of testing, both automated and manual, make sure your solution holds up reliably across devices, browsers, and operating environments with no surprises after launch.",
+      "Our QA specialists test the product on relevant devices, browsers, and operating systems prior to launch. Functionality, usability, performance, compatibility, and security are all checked, and problems are fixed before they negatively impact the end-user experience.",
     image:
       "/images/solutions/fitness/proces-icon-4.webp",
   },
   {
     id: 5,
-    title: "Deployment",
+    title: "Launch and Deployment",
     description:
-      "Once testing gives the all-clear, we take your application, software, or website live in the right production environment whether that's a cloud platform, enterprise server, web hosting setup, or mobile app store. Every launch is handled with care: secure, seamless, and closely monitored from the moment it goes live.",
+      "We get the product ready for release after it passes testing and is approved by you. Depending on the project, this could entail enterprise server infrastructures, cloud configuration, web deployment, or submissions to mobile app stores.",
     image:
       "/images/solutions/fitness/proces-icon-5.webp",
   },
   {
     id: 6,
-    title: "Maintenance & Upgrades",
+    title: "Ongoing Enhancement",
     description:
-      "Launch day isn't the finish line, it's just the beginning of our partnership. We stick around to provide ongoing maintenance, performance monitoring, security updates, bug fixes, and feature enhancements, keeping your digital solution sharp, secure, and ready to grow right alongside your business.",
+      "Your application and whatever you get from us still need attention. Our team helps you stay consistent as your business grows and expands. Offering maintenance for security upgrades, performance monitoring, feature enhancement, and bug fixes.",
     image:
       "/images/proces-icon-6.png",
   },
@@ -123,11 +123,8 @@ export const processSteps = [
 
 export const slides = [
   {
-    title: "Looking for a Development Team That Actually Gets Your Business?",
-    description1: `For businesses comparing a mobile app development company in Los Angeles, we can support product 
-strategy, design, engineering, and ongoing maintenance. For organizations in the region, our app
-development company Los Angeles services can cover discovery, UI/UX, engineering, QA, deployment, 
-and ongoing support.`,
+    title: "Searching for a Development Team that actually gives a smart plan for growth?",
+    description1: `One-size-fits-all strategies don't work for all businesses. Most probably, your app needs various system integrations to improve the underlying software program.`,
     description2:
       ``,
 
@@ -159,17 +156,10 @@ and ongoing support.`,
   },
 
   {
-    title: "Deliver Mobile App and Software Development Services Across the USA",
+    title: "Deliver 20+ successful mobile application services across the USA",
 
     description1:
-      `Hiring a development team isn't just about finding people who can write code. It's about finding 
-professionals who genuinely understand your goals, communicate clearly at every step, and build 
-technology that solves the real problems your business faces. Whether you're launching something 
-brand new or upgrading a platform that's already live, our developers partner with startups, SMBs, 
-and enterprises across the USA to build reliable digital products shaped around their market, their 
-users, and their business goals. Businesses looking for an app development company USA partner 
-can work with a team aligned to U.S. business goals, communication needs, and delivery 
-expectations.`,
+      `Finding the right app development partner is hard. Your project needs a proper team that builds around your goals while boosting overall operations. Not just discussing on a random call or sharing a portfolio. That's why we get in the thick of things and promise to deliver high-quality apps that help your business grow faster. From the first scheduled call to post-launch support, our team is 24/7 in touch with you. Let's scroll below to read what you get from us:`,
     description2:
       "",
     services: [
@@ -218,16 +208,11 @@ export const portfolioSlides = [
     heading: "Find the Right Fit for Your Next Project",
     title: "Supply Chain Management App",
     description:
-      `
-      Modern B2B trade moves fast and this supply chain management app was built to keep pace with it. 
-Designed to tackle the everyday headaches of scattered data and clunky interfaces, it brings structure, 
-speed, and security to B2B operations that used to run on spreadsheets and guesswork. The result? A 
-platform that turns supply chain complexity into a competitive advantage.
-      `,
+      "An entire supply chain is usually dragged down by manual alterations and communication breakdowns when procurement data is scattered across spreadsheets. This software for supply chain management was created to move crucial B2B transactions into a more structured online setting while structuring the overall management.",
     features: [
-      "A Global Hub for Chemical Procurement",
-      "Built to Serve Industries Across the Board",
-      "Where Innovation Meets Real-World Experience",
+      "A Centralized Hub for Chemical Procurement",
+      "Procurement Workflows Designed for B2B Operations",
+      "Features Supporting Multiple Industry Requirements",
     ],
     technologies: [
       {
@@ -256,12 +241,12 @@ platform that turns supply chain complexity into a competitive advantage.
     heading: "Find the Right Fit for Your Next Project",
     title: "Manufacturing App Development",
     description:
-      "With a legacy of over 40 years in film conversion, extrusion, and manufacturing, this client has stood as an industry leader. Built on a relentless commitment to quality and customer satisfaction that's kept them at the forefront of innovation in the film industry.",
+      "With over 40 years of film digitization, bending, and manufacturing experience, our customer required a digital solution that proved its dedication to operational effectiveness and quality. In order to associate industry experience with a more modern digital stance, we focus on supporting its established production processes with technology tailored to its business needs.",
 
     features: [
-      "Innovation-Driven Experience",
-      " Customer-Centric Approach",
-      "Efficiency Through Technology",
+      "Technology Built Around Manufacturing Operations",
+      "Support for Quality-Focused Processes",
+      "Improved Digital Efficiency and Accessibility",
     ],
 
     technologies: [
@@ -294,13 +279,12 @@ platform that turns supply chain complexity into a competitive advantage.
     heading: "Endeavors That Make Us Proud",
     title: "HRMS Development Solution",
     description:
-      "Meet Devapp Grid HRMS, built by Devapp Grid. A smarter way to run your HR department from end to end, designed to take the weight off your team's shoulders and put your workforce first.",
+      "Using multiple platforms for hiring, interviewing, and onboarding could lead HR personnel to unnecessary work. DevApp Grid's HRMS solution was developed to consolidate crucial hiring and workforce operations into a single, easily accessible platform.",
 
     features: [
-      "Post Jobs in Minutes, Not Hours",
-      "One Place to Track and Manage Every Candidate",
-      "Interviews That Run Smoother, Start to Finish",
-      "Onboarding Made Simple From Day One and Beyond",
+      "Quick Job Posting and Vacancy Management",
+      "Centralized Candidate Tracking",
+      "Structured Interview Management",
     ],
 
     technologies: [
@@ -324,59 +308,37 @@ export const services = [
     image: "/images/home/Services_We_Offer_11.webp",
     title: "Custom Software Development",
     description:
-      `We design and build scalable enterprise software, CRM systems, ERP solutions, SaaS platforms, and 
-business automation tools engineered around how your operations actually run, not a one-size-fits-all 
-template. Our custom software development services include business applications, CRM and ERP 
-platforms, SaaS products, workflow automation, integrations, and modernization.`
+      `We support SaaS products, ERP and CRM systems, custom applications, and enterprise platforms to modernize their business. Our custom software development in the USA offers services with 100% security, fully integrated systems, high-end functionality, and scalability.`
   },
   {
     image: "/images/home/Services_We_Offer_2.webp",
     title: "AI Development",
     description:
-      `From generative AI applications to intelligent AI agents, chatbots, and smart automation tools, we 
-build AI-powered solutions that sharpen customer experiences, streamline your operations, and keep 
-you ahead of the innovation curve. As an AI development company, we connect practical AI 
-capabilities with real business workflows rather than adding automation without a clear purpose.`
+      `If you want to grow and evolve over time, you have to modernize your business along with industry trend changes. AI is a new era, and your business wants to change the old legacy. As an AI development agency, we help businesses automate workflows that balance their work and life. Offering AI agents, generative AI applications, and advanced intelligent chatbots.`
   },
   {
     image: "/images/home/Services_We_Offer_3.webp",
     title: "Web Development",
     description:
-      `We build fast, responsive websites and web applications designed to improve user 
-experience, strengthen your online presence, and support long-term growth.
-As a trusted web development company USA business can work with, we focus on web 
-design, web application development, performance, accessibility, technical SEO, and 
-secure integrations—creating digital experiences that work smoothly across every device.
-`
+      `We have a strong development team that works across the backend and frontend technologies built high end solutions that support your enterprise. Offering custom web applications, complex digital platforms, and responsive websites for all business ranges and industries.`
   },
   {
     image: "/images/home/Services_We_Offer_4.webp",
     title: "Mobile App Development",
     description:
-  `We build engaging iOS, Android, and cross-platform mobile apps that deliver standout user 
-experiences, drive real engagement, and support your business growth with scalable, feature-rich 
-solutions built to last. We cover native app development, cross-platform frameworks, mobile
-UI/UX, API connectivity, analytics, security, and continuous optimization.`    
+      `In every scale business, there's one thing that is common: APP. Our professional mobile app developers cover all the development side in an easy way with no delays in your projects under robust security. Offering Android applications, Cross-platform development with React native and Flutter, API integrations, user-friendly UI/UX, and native iOS applications.`    
   },
   {
     image: "/images/home/Services_We_Offer_5.webp",
     title: "IT Staff Augmentation",
     description:
-  `Scale your development capabilities fast. Our experienced IT professionals slot seamlessly into your 
-existing team, helping you speed up delivery without compromising on flexibility, transparency, or 
-quality. As an IT staff augmentation company, we add experienced developers and specialists to 
-your existing team without forcing a one-size-fits-all delivery model.`   
+      `If you need a single dedicated developer or full support for your entire project, just reach out. Our qualified IT staff augmentation services support organizations in extending their active development expertise with our specialist designers, QA engineers, developers, and technical team. Giving you fully flexible options that match your workflow.`   
   },
   {
     image: "/images/home/Services_We_Offer_6.webp",
     title: "Cloud Consulting",
-    description:`Get more out of your cloud infrastructure with expert consulting that boosts scalability, tightens 
-security, cuts operational costs, and ensures reliable performance backed by custom cloud strategies 
-and smooth, hassle-free migration. Our cloud consulting services cover architecture, migration 
-planning, scalability, security, cost visibility, and ongoing cloud optimization. Our cloud work 
-includes cloud-native architecture, migration, DevOps practices, infrastructure optimization, 
-security, and cost management.
-`
+    description:
+      `Cloud decisions affect more than where your data lives. They influence application performance, operational costs, security, and how easily your business can scale. Our cloud consulting services help businesses plan cloud architecture, manage migrations, improve infrastructure, and optimize existing environments. We focus on practical cloud strategies that support reliable operations without adding unnecessary complexity.`
   },
 ];
 export const testimonials = [
