@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useState, useRef } from "react";
-import { ArrowLeft, ArrowRight, ChevronRight, Star } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronRight, Star, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import ContactForm from "../../contactForm/ContactForm";
+import { faqs_home_data } from "../../../../utils/data";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -59,11 +60,20 @@ const cardVariants = {
 };
 
 const redCards = [1, 3, 5, 7];
-
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs_home_data.map((f) => ({
+    "@type": "Question",
+    name: String(f.question),
+    acceptedAnswer: { "@type": "Answer", text: String(f.answer).replace(/<[^>]*>/g, "") },
+  })),
+};
 // Homepage counters ke asli numbers (HTML mein yahi dikhenge)
 const STATS = { retention: 96, saas: 19, industries: 30, projectStart: 24 };
 
 export default function Home() {
+  const [open, setOpen] = useState(-1);
   // Asli numbers pehle se — Google aur bina-JS visitors ko "96%" nazar aaye, "0%" nahi
   const [retention, setRetention] = useState(STATS.retention);
   const [saas, setSaas] = useState(STATS.saas);
@@ -145,6 +155,10 @@ export default function Home() {
   ];
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }}
+      />
       <div className="">
         <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 w-full">
           {/* LEFT CONTENT */}
@@ -208,7 +222,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-          </section>  
+          </section>
         </div>
 
         <div
@@ -1291,7 +1305,53 @@ export default function Home() {
               </Link>
             </div>
           </div>
+
         </section>
+        <section className="mt-5 w-full px-3 sm:px-5 py-10 sm:py-12 max-w-7xl mx-auto">
+          <div className="mt-12 space-y-4">
+            {faqs_home_data.map((faq, index) => {
+              const isOpen = open === index;
+
+              return (
+                <div
+                  key={index}
+                  className="border border-gray-200 rounded-lg overflow-hidden"
+                >
+                  <button
+                    type="button"
+                    onClick={() => setOpen(isOpen ? -1 : index)}
+                    className="w-full flex justify-between items-center gap-4 px-5 py-5 text-left"
+                    aria-expanded={isOpen}
+                  >
+                    <span className="font-semibold text-lg">
+                      {faq.question}
+                    </span>
+
+                    <span
+                      className={`shrink-0 transition-transform duration-300 ease-in-out ${isOpen ? "rotate-180" : "rotate-0"
+                        }`}
+                    >
+                      <ChevronDown size={22} />
+                    </span>
+                  </button>
+
+                  {/* Smooth FAQ Content */}
+                  <div
+                    className={`grid transition-[grid-template-rows] duration-500 ease-in-out ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+                      }`}
+                  >
+                    <div className="overflow-hidden">
+                      <div className="px-5 pb-5 text-[16px] leading-8 text-black ">
+                        {faq.answer}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
         <div className="mt-12 w-full px-3 sm:px-5 py-10 sm:py-12 max-w-7xl mx-auto">
           <h2 className="flex items-center justify-center text-lg sm:text-xl md:text-2xl font-bold text-black leading-tight text-center">
             Let&apos;s Talk About What You&apos;re Looking to Build.

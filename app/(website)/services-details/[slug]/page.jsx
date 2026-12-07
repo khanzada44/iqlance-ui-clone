@@ -44,9 +44,9 @@ const SERVICE_SEO = {
       "React Native app development for iOS and Android from one codebase. Ship faster, cut costs and keep a native look and feel on every device.",
   },
   "flutter-app-development": {
-    title: "Flutter App Development Company | DevApp Grid",
+    title: "Flutter App Development Company USA | DevApp Grid",
     description:
-      "Flutter app development for beautiful iOS, Android and web apps from one codebase. Fast builds, smooth animations and lower development cost.",
+      "DevApp Grid is a Los Angeles Flutter app development company building fast iOS, Android and web apps from one codebase. Get a free consultation.",
   },
   "cross-platform-app-development": {
     title: "Cross-Platform App Development Services | DevApp Grid",

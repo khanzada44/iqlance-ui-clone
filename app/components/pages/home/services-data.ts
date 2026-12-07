@@ -81,7 +81,7 @@ export const processSteps = [
   },
   {
     id: 2,
-    title: "Strategy, Architecture",
+    title: "Strategy & Architecture",
     description:
       "Once the requirements are clear, we plan the product structure, technical architecture, and user experience. Our designers and solution architects develop wireframes, prototypes, and system plans so you can review the direction before development begins.",
     image:
@@ -326,7 +326,7 @@ export const services = [
     image: "/images/home/Services_We_Offer_4.webp",
     title: "Mobile App Development",
     description:
-      `In every scale business, there's one thing that is common: APP. Our professional mobile app developers cover all the development side in an easy way with no delays in your projects under robust security. Offering Android applications, Cross-platform development with React native and Flutter, API integrations, user-friendly UI/UX, and native iOS applications.`    
+      `In every scale business, there's one thing that is common: APP. Our professional mobile app developers cover all the development side in an easy way with no delays in your projects under robust security. Offering Android applications, Cross-platform development with React Native and Flutter, API integrations, user-friendly UI/UX, and native iOS applications.`    
   },
   {
     image: "/images/home/Services_We_Offer_5.webp",
