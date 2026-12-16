@@ -277,38 +277,112 @@ export default function Logistic() {
     }
   }, [statusMessage.text]);
 
-  // Section 1 Bullet Points
-  const topBulletPoints = [
-    "On-demand transportation and courier apps",
-    "Fleet management and route optimization apps",
-    "Warehouse and inventory tracking apps",
-    "Real-time shipment tracking and delivery apps",
-    "Freight and cargo management apps",
-  ];
-
-  // Section 2 Feature Items
+  // Section 2: Custom logistics app types
   const bottomFeatures = [
     {
-      title: "Real-time tracking and route optimization:",
+      title: "Fleet Management Applications:",
       description:
-        "Reduce delays and fuel costs with real-time vehicle tracking and intelligent route optimization.",
+        "Keep vehicle information, driver assignments, maintenance records, and fleet activity accessible through a central platform. Fleet managers can review vehicle availability, monitor assigned trips, and maintain records needed for day-to-day operations.",
     },
     {
-      title: "Seamless system integration:",
+      title: "On-Demand Delivery and Courier Apps:",
       description:
-        "Connect your logistics app with existing fleet and warehouse management systems for smooth and efficient operations.",
+        "Develop applications that connect customers, dispatch teams, and delivery personnel. Features can include service requests, delivery assignments, estimated arrival information, order status updates, and delivery confirmation.",
     },
     {
-      title: "Automated dispatch and scheduling:",
+      title: "Warehouse and Inventory Management Apps:",
       description:
-        "Improve operational efficiency with automated dispatching, scheduling, and task management.",
+        "Track incoming stock, outgoing orders, product movement, and inventory levels. Depending on operational requirements, the application can support barcode scanning, RFID integration, stock updates, and warehouse task management.",
     },
     {
-      title: "Secure and scalable architecture:",
+      title: "Freight and Cargo Management Systems:",
       description:
-        "Build a secure and scalable logistics solution that can adapt and grow alongside your business needs.",
+        "Manage shipment details, freight orders, cargo records, documentation, and transportation schedules. These applications can help logistics teams coordinate shipments and maintain access to important information throughout the process.",
     },
   ];
+
+  // Slider: naya text, images wahi purani (data.ts ke slides se)
+  const logisticsSlides = [
+    {
+      title: "Advanced Driving Features Designed for Modern Fleet Management",
+      description:
+        "Don’t be confused about the next stop, routes, and delivery information. We get it. With our app, drivers can easily track down information, add trip details, and access everything they need in one place. Here’s what you get:",
+      points: [
+        "Automated delivery status updates",
+        "Driver activity alerts and notifications",
+        "Live route monitoring and trip monitoring",
+        "Integrated GPS navigation",
+        "Shipment and delivery tracking",
+      ],
+    },
+    {
+      title: "Take Your Logistics App Across Different Countries",
+      description:
+        "With our service, you can incorporate localization options into a single unified platform, from region-specific language settings to a fully translated interface. These include:",
+      points: [
+        "Expand your business into new regions",
+        "Support for international and local languages",
+        "User-selected language settings",
+        "Customized local app menus, navigation, and labels",
+        "Translated API integration",
+      ],
+    },
+    {
+      title: "Keep in Contact With Real-Time Driver Communication",
+      description:
+        "For a better logistics experience, good communication tools are essential. When a delivery issue requires attention, people should have an easy and clear way to reach the right contact. DevApp Grid’s expert logistics developers can incorporate the following options according to your requirements:",
+      points: [
+        "Configurable support availability and contact options",
+        "Video calling and in-app voice options",
+        "Image and document attachment support",
+        "Customer enquiry and support chat",
+      ],
+    },
+    {
+      title: "Automated Trip Logging for Complete Visibility",
+      description:
+        "Your business has to manage more than deliveries at a time. Route planning, shipment records and tracking, and dispatch decisions all influence how efficiently your business runs. We develop logistics applications with practical tools that help your business:",
+      points: [
+        "Support business expansion",
+        "Plan routes more efficiently",
+        "Keep shipment records accessible",
+        "Integrate and connect your existing systems",
+      ],
+    },
+  ].map((item, i) => ({ ...item, id: i + 1, image: slides[i]?.image ?? "" }));
+
+  // Image + text sections: naya text, images wahi purani (ServiceSectionData se)
+  const serviceSections = [
+    {
+      title: "Improve Your Business Performance with DevApp Grid",
+      description:
+        "DevApp Grid helps businesses digitize their operations with smart logistics app development and scalable solutions designed for modern transportation and an intelligent supply chain ecosystem.",
+      features: [
+        "Post-launch support",
+        "Cross-platform development",
+        "Flexible development",
+        "Cloud-based infrastructure",
+        "Courier and dispatch software",
+        "Supply chain management solutions",
+      ],
+    },
+    {
+      title: "Smart Logistics App Development Solutions to Optimize Your Operations",
+      description:
+        "DevApp Grid’s logistics app development solutions are customized to take the hassle out of the daily management and operational challenges that businesses face. Our services are cost-effective, boost your work efficiency, and integrate smoothly with your existing systems.",
+      features: [
+        "Fast integration with TMS and RFID platforms",
+        "Enhanced customer satisfaction",
+        "AI automation integration",
+        "Ongoing support and maintenance",
+        "Live tracking system",
+      ],
+    },
+  ].map((item, i) => ({
+    ...item,
+    imageUrl: ServiceSectionData[i]?.imageUrl ?? "",
+    imageAlt: item.title,
+  }));
 
   return (
     <>
@@ -328,34 +402,20 @@ export default function Logistic() {
               </h1>
 
               <p className="text-base md:text-lg leading-relaxed text-black">
-                Whether it's building an all-in-one logistics management platform or a
-                specialized transportation solution, our team of experienced developers is
-                ready to bring your project to life. We craft custom apps designed to
-                simplify logistics operations and make transportation management more efficient than ever.
+                DevApp Grid is a top-ranking logistics app development company in
+                Los Angeles that creates custom applications for fleet operations,
+                freight operators, distributors, and transportation providers, because
+                managing deliveries, shipments, warehouse activities, and vehicles
+                across different areas and countries needs more than spreadsheet
+                documentation and data gathering.
               </p>
 
               <p className="text-base md:text-lg leading-relaxed text-black">
-                By combining the latest technologies with proven development practices,
-                we deliver logistics apps that
-                streamline processes and improve everyday operations for businesses like yours.
+                We have skilled logistics app developers who build intuitive delivery
+                tracking apps that ease your daily operations. With our app, you can plan
+                your daily logistics operations and get a clear view of what is
+                happening at each stage of the delivery process.
               </p>
-
-              <p className="text-base md:text-lg leading-relaxed text-black">
-                Our logistics app development services include:
-              </p>
-
-              {/* Bullet points */}
-              <ul className="space-y-3 pt-2">
-                {topBulletPoints.map((point, index) => (
-                  <li
-                    key={index}
-                    className="flex items-center gap-2 font-semibold text-black text-base md:text-lg"
-                  >
-                    <ChevronRight className="w-5 h-5 text-black shrink-0" />
-                    <span>{point}</span>
-                  </li>
-                ))}
-              </ul>
 
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-4 pt-6">
@@ -556,22 +616,22 @@ export default function Logistic() {
           {/* Top Heading */}
           <div className="text-center max-w-6xl mx-auto mb-8">
             <h2 className="text-2xl md:text-3xl font-bold text-black mb-6 leading-snug px-5">
-              Transportation and Logistics App Development Company for Western US Businesses
+              Logistics App Development Expertise Built Around Real-World Delivery Challenges
             </h2>
 
             <div className="space-y-4 text-sm md:text-base text-black leading-relaxed text-center px-5">
               <p>
-                For companies across the West, we develop custom software solutions built
-                for the transportation and logistics industry. Our apps are designed to
-                make operations run more smoothly, improve overall efficiency, and cut
-                down on delays across the supply chain, all while giving businesses
-                better visibility and control over their logistics processes.
+                Since 2018, we have delivered more than 20 logistics apps. We know how
+                difficult it is to manage different delivery schedules and regional
+                requirements, meet customer expectations, and track every delivery. But
+                not anymore. With our logistics applications, you can handle it all
+                without the hassle.
               </p>
 
               <p>
-                We take the time to understand what makes each company unique, tailoring
-                our approach so that every app we build reflects the specific goals and
-                operational needs of the business we&apos;re working with.
+                Our professional team supports businesses that need technology and
+                advanced applications for local and international delivery networks,
+                real-time shipment tracking, and AI-based route optimization systems.
               </p>
             </div>
           </div>
@@ -591,17 +651,16 @@ export default function Logistic() {
           <div className="max-w-5xl mx-auto">
             <div className="text-center mb-10">
               <h2 className="text-2xl md:text-3xl font-bold text-black mb-4 leading-snug px-5">
-                Logistics App Development Solutions for Modern Transportation
-                Challenges
+                Custom Logistics App Development for Different Business Operations
               </h2>
 
               <p className="text-sm md:text-base text-black max-w-4xl mx-auto leading-relaxed px-5">
-                Developing user-friendly apps for businesses in the transportation and
-                logistics sector is what we specialize in. From concept through
-                deployment, we manage the complete process, taking care of every stage so
-                businesses can concentrate on running their operations while we handle
-                the technical side of building an effective logistics management
-                solution.
+                Not all logistics firms manage deliveries, vehicles, and orders in the
+                same way. While a freight operator would concentrate on cargo movement,
+                documentation, and shipment visibility, a courier business might have
+                to allocate hundreds of deliveries every day. DevApp Grid offers custom
+                logistics app development according to each company&apos;s needs and
+                procedures. Our logistics applications can support:
               </p>
             </div>
 
@@ -633,13 +692,12 @@ export default function Logistic() {
               />
 
               <h2 className="mt-5 text-2xl sm:text-3xl md:text-4xl font-bold leading-tight faq">
-                Ready to Build a Custom Logistics App for Your Business?
+                Looking for a Logistics App Development Company for Your Business?
               </h2>
 
               <p className="mt-4 text-sm sm:text-base text-black max-w-3xl mx-auto leading-7 faq">
-                Partner with our logistics app development company to create
-                scalable, feature-rich logistics mobile applications tailored to
-                your needs.
+                Collaborate with our skilled logistics developers in Los Angeles and
+                take your daily operations to the next level.
               </p>
 
               {/* Contact Box */}
@@ -689,18 +747,20 @@ export default function Logistic() {
                 clickable: true,
               }}
             >
-              {slides.map((slide) => (
+              {logisticsSlides.map((slide) => (
                 <SwiperSlide key={slide.id}>
                   <div className="flex flex-col lg:flex-row gap-8 lg:gap-10 mb-10 px-5">
                     {/* Image */}
-                    <div className="w-full lg:w-1/2">
-                      <img
-                        src={slide.image}
-                        alt={slide.title}
-                        loading="lazy"
-                        className="w-full h-64 sm:h-80 md:h-96 lg:h-155 object-cover"
-                      />
-                    </div>
+                    {slide.image && (
+                      <div className="w-full lg:w-1/2">
+                        <img
+                          src={slide.image}
+                          alt={slide.title}
+                          loading="lazy"
+                          className="w-full h-64 sm:h-80 md:h-96 lg:h-155 object-cover"
+                        />
+                      </div>
+                    )}
 
                     {/* Content */}
                     <div className="w-full lg:w-1/2">
@@ -732,7 +792,7 @@ export default function Logistic() {
         </section>
 
         <section className="w-full max-w-7xl mx-auto px-4 py-12 md:py-16 space-y-16 md:space-y-24">
-          {ServiceSectionData.map((item, index) => {
+          {serviceSections.map((item, index) => {
             const isEven = index % 2 === 0;
 
             return (
@@ -765,14 +825,16 @@ export default function Logistic() {
                 </div>
 
                 {/* Image Side */}
-                <div className="w-full lg:w-1/2 min-h-87.5 sm:min-h-112.5 relative overflow-hidden shadow-sm">
-                  <img
-                    src={item.imageUrl}
-                    alt={item.imageAlt || item.title}
-                    loading="lazy"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+                {item.imageUrl && (
+                  <div className="w-full lg:w-1/2 min-h-87.5 sm:min-h-112.5 relative overflow-hidden shadow-sm">
+                    <img
+                      src={item.imageUrl}
+                      alt={item.imageAlt || item.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                )}
               </div>
             );
           })}
@@ -788,12 +850,11 @@ export default function Logistic() {
                 className="w-14 h-14 sm:w-16 sm:h-16 mx-auto"
               />
               <h2 className="mt-5 text-2xl sm:text-3xl md:text-4xl font-bold leading-tight faq">
-                Ready to Build a Custom Logistics App?
+                Need a Logistics App for Your Business?
               </h2>
               <p className="mt-4 text-sm sm:text-base text-black max-w-3xl mx-auto leading-7 faq">
-                Partner with our logistics app development company to streamline
-                fleet management, delivery tracking, and supply chain
-                operations.
+                Talk to our logistics software experts and get a free consultation for
+                your project requirements.
               </p>
               <div className="flex justify-center">
                 <div className="w-[80%] mt-8 border border-red-500 bg-red-50 p-5 flex flex-col lg:flex-row justify-center items-center gap-5">
