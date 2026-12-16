@@ -12,16 +12,18 @@ import ContactForm from "../../contactForm/ContactForm"; // pehle import hi nahi
 import { partners } from "../../../../utils/data";
 
 import { parseBlogs } from "./blog-utils"; // server bhi isi file se leta hai
+import { blogList } from "./data";
 
+// Blog cards ki list ab data.ts (blogList) mein hai — wahi list detail pages bhi banati hai
+const BLOG_POSTS = blogList;
 
 export default function Blog({ initialBlogs = [], initialLastPage = 1 }) {
   const router = useRouter();
-  // ?category_id= browser mein parho (server par nahi — is se page HTML khaali nahi hota)
   const [categoryId, setCategoryId] = useState(null);
   useEffect(() => {
     try {
       setCategoryId(new URLSearchParams(window.location.search).get("category_id"));
-    } catch {}
+    } catch { }
   }, []);
 
   const [formData, setFormData] = useState({
@@ -226,11 +228,10 @@ export default function Blog({ initialBlogs = [], initialLastPage = 1 }) {
                     <form onSubmit={handleSubmit} className="space-y-6">
                       {statusMessage.text && (
                         <div
-                          className={`p-3 text-sm rounded ${
-                            statusMessage.type === "success"
+                          className={`p-3 text-sm rounded ${statusMessage.type === "success"
                               ? "bg-green-100 text-green-700"
                               : "bg-red-100 text-red-700"
-                          }`}
+                            }`}
                         >
                           {statusMessage.text}
                         </div>
@@ -342,7 +343,7 @@ export default function Blog({ initialBlogs = [], initialLastPage = 1 }) {
 
           <section>
             <div>
-              <h2 className="md:text-5xl text-center leading-tight text-3xl font-bold">
+              <h2 className="md:text-5xl text-center text-3xl ">
                 Our Latest Articles
               </h2>
               <p className="mt-2 space-y-6 text-center md:text-lg leading-7">
@@ -351,106 +352,39 @@ export default function Blog({ initialBlogs = [], initialLastPage = 1 }) {
             </div>
           </section>
 
-          <section className="mt-12 mb-8">
-            {fetchingBlogs ? (
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto p-4 py-10">
-                {[1, 2, 3].map((item) => (
-                  <div key={item} className="w-full space-y-4 animate-pulse">
-                    <div className="h-48 bg-gray-200 rounded-lg"></div>
-                    <div className="h-6 bg-gray-200 rounded w-3/4"></div>
-                    <div className="space-y-2">
-                      <div className="h-4 bg-gray-200 rounded"></div>
-                      <div className="h-4 bg-gray-200 rounded w-5/6"></div>
+          <section className="w-full bg-white py-12 px-4 sm:px-6 lg:px-8">
+            <div className="mx-auto max-w-6xl">
+              <div className="grid grid-cols-1 gap-7 md:grid-cols-3">
+                {BLOG_POSTS.map((post) => (
+                  <Link
+                    key={post.id}
+                    href={`/blog/${post.slug}`}
+                    className="group block focus:outline-none"
+                  >
+
+                    <div className="aspect-16/10.5 w-full overflow-hidden bg-[#0b0b0d]">
+                      <img
+                        src={post.image}
+                        alt={post.title}
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
                     </div>
-                  </div>
-                ))}
-              </div>
-            ) : blogs && blogs.length > 0 ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {blogs.map((blog, index) => (
-                  <div
-                    key={`${blog.slug}-${index}`}
-                    className="p-px bg-transparent hover:bg-linear-to-r hover:from-red-300 hover:to-red-800 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-300"
-                  >
-                    <Link
-                      href={`/blog/${encodeURIComponent(blog.slug)}`}
-                      className="group block overflow-hidden bg-white h-full"
-                    >
-                      <div className="relative aspect-4/3 overflow-hidden">
-                        {blog.image_url || blog.image ? (
-                          <Image
-                            src={blog.image_url || blog.image}
-                            alt={blog.title}
-                            fill
-                            unoptimized
-                            className="object-cover transition duration-500 group-hover:scale-105"
-                          />
-                        ) : (
-                          <div className="flex h-full w-full items-center justify-center bg-gray-200">
-                            No Image
-                          </div>
-                        )}
-                      </div>
 
-                      <div className="p-5">
-                        <h3 className="mt-3 text-xl font-semibold leading-7 text-red-800 line-clamp-2">
-                          {blog.title}
-                        </h3>
-                      </div>
-                    </Link>
-                  </div>
+                    {/* Crimson Blog Title Below Image */}
+                    <h3 className="mt-3.5 line-clamp-2 text-[15px] leading-[1.4] font-medium text-[#b51d23] transition-colors duration-200 group-hover:text-[#7c1015]">
+                      {post.title}
+                    </h3>
+                  </Link>
                 ))}
               </div>
-            ) : (
-              <div className="text-center py-10 text-gray-500">
-                New articles are coming soon.{" "}
-                <Link href="/contact-us" className="font-semibold text-red-600 underline">
-                  Talk to our team
-                </Link>
-              </div>
-            )}
-
-            {/* Pagination */}
-            {lastPage > 1 && (
-              <nav className="mt-10 flex items-center justify-center gap-2" aria-label="Blog pages">
-                <button
-                  type="button"
-                  onClick={() => handlePageChange(currentPage - 1)}
-                  disabled={currentPage === 1}
-                  className="border border-gray-300 px-4 py-2 text-sm font-semibold disabled:opacity-40"
-                >
-                  Previous
-                </button>
-                {Array.from({ length: lastPage }, (_, i) => i + 1).map((n) => (
-                  <button
-                    key={n}
-                    type="button"
-                    onClick={() => handlePageChange(n)}
-                    aria-current={n === currentPage ? "page" : undefined}
-                    className={`h-10 w-10 text-sm font-semibold ${
-                      n === currentPage ? "bg-red-700 text-white" : "border border-gray-300 hover:border-red-600"
-                    }`}
-                  >
-                    {n}
-                  </button>
-                ))}
-                <button
-                  type="button"
-                  onClick={() => handlePageChange(currentPage + 1)}
-                  disabled={currentPage === lastPage}
-                  className="border border-gray-300 px-4 py-2 text-sm font-semibold disabled:opacity-40"
-                >
-                  Next
-                </button>
-              </nav>
-            )}
+            </div>
           </section>
         </div>
 
         <ContactForm />
       </div>
 
-      {/* Partners Marquee */}
+
       {Array.isArray(partners) && partners.length > 0 && (
         <section className="mb-5 overflow-hidden">
           <div className="marquee">
