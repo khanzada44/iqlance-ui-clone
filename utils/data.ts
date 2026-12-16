@@ -451,7 +451,7 @@ export const technologies = [
 export const stats = [
   {
     icon: '/images/about/about-us/icon-5.webp',
-    value: "8+",
+    value: "10+",
     line1: "Years",
     line2: "of experience",
   },
