@@ -446,7 +446,7 @@ export default function Home() {
                 </p>
 
                 <p className="mt-5 sm:mt-6 text-black  leading-7 sm:leading-8 text-base sm:text-lg">
-                  With more than 9 years of experience, DevApp Grid has helped
+                  With more than 10 years of experience, DevApp Grid has helped
                   businesses build, modernize, and scale technology platforms across
                   AI, data, cloud, software engineering, and app development. Then
                   what are you waiting for? Book a free call and scale your business.

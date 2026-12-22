@@ -930,7 +930,7 @@ export default function OnDemand() {
               Offshore Web, Mobile & Software Development Company
             </h2>
             <p>
-              DevApp Grid is a leading software development company with over 7 years of experience.
+              DevApp Grid is a leading software development company with over 10 years of experience.
               Over the years, our team has completed more than 1,500 projects for companies of every size,
               offering flexible solutions and real business value.
             </p>
