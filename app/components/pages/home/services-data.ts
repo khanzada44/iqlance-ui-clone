@@ -24,33 +24,37 @@ export const servicesData = [
     id: 1,
     title: "Hire Mobile App Developers",
     description:
-      "You have an idea for an app and we have the appropriate people to develop it. Our mobile app developers use Flutter, React Native, iOS, and Android to transform your specifications into a functional application. Bring your ideas to us, and our developers will help you make them a fantastic reality.",
+      "You have an idea for an app, and we have the right people to build it. Our mobile app developers use Flutter, React Native, iOS, and Android to turn your specifications into a working application. Bring us your idea, and our developers will help you make it a reality.",
     icon: "/icons/mobile-app-hire-icn.svg",
     button: "Hire Now",
+    href: "/services-details/hire-mobile-app-developers",
   },
   {
     id: 2,
     title: "Hire Software Developers",
     description:
-      "If you need additional help to advance your software project, then contact DevApp Grid. We have various experienced software developers to create unique apps, including APIs, improve the current systems, or create new features. Obtain the technical support your project needs without delaying your plans.",
+      "Need extra help to move your software project forward? Contact DevApp Grid. Our experienced software developers build custom apps and APIs, improve existing systems, and add new features, so you get the technical support your project needs without delaying your plans.",
     icon: "/images/wd-icn.png.webp",
     button: "Hire Now",
+    href: "/services-details/hire-software-developers",
   },
   {
     id: 3,
     title: "Hire AI Developers",
     description:
-      "Do you want to grow your business in line with current industry trends? Then employ AI in your business. Our AI developers provide automation solutions, intelligent apps, and personalized AI agents that lessen manual labor and improve daily operations.",
+      "Want to grow your business in line with current industry trends? Bring AI into your business. Our AI developers build automation solutions, intelligent apps, and custom AI agents that reduce manual work and improve daily operations.",
     icon: "/images/ai-ml-offer-Generative-ai.png",
     button: "Hire Now",
+    href: "/services-details/hire-ai-developers",
   },
   {
     id: 4,
     title: "Hire Full-Stack Developers",
     description:
-      "Work with full-stack developers who handle it all front-end, back-end, and everything in between delivering web applications that are robust, high-performing, and built to go the distance from first concept to final deployment.",
+      "Work with full-stack developers who handle it all: front-end, back-end, and everything in between. They deliver web applications that are robust, high-performing, and built to last, from first concept to final deployment.",
     icon: "/images/full-stack-developer_icon.png",
     button: "Hire Now",
+    href: "/services-details/hire-full-stack-developers",
   },
   // {
   //   id: 5,
@@ -76,6 +80,7 @@ export const processSteps = [
     title: "Requirement Analysis",
     description:
       "We start with your business requirements, target audience, and existing systems. Our team discusses the challenges you're trying to solve, identifies technical considerations, and defines the project scope before recommending a development approach.",
+    // Step 1 ka apna icon public/images/solutions/fitness/proces-icon-1.webp mein upload karke yahan lagayein
     image:
       "/images/solutions/fitness/proces-icon-2.webp",
   },
@@ -83,7 +88,7 @@ export const processSteps = [
     id: 2,
     title: "Strategy & Architecture",
     description:
-      "Once the requirements are clear, we plan the product structure, technical architecture, and user experience. Our designers and solution architects develop wireframes, prototypes, and system plans so you can review the direction before development begins.",
+      "Once the requirements are clear, we plan the product structure, technical architecture, and user experience. Our designers and solution architects create wireframes, prototypes, and system plans so you can review the direction before development begins.",
     image:
       "/images/solutions/fitness/proces-icon-2.webp",
   },
@@ -91,7 +96,7 @@ export const processSteps = [
     id: 3,
     title: "Development",
     description:
-      "Our developers begin developing the application utilizing technologies appropriate for your project after the plan has been accepted. While keeping you informed of our progress, we focus on core functionality, frontend and backend development, APIs, integrations, and critical security requirements.",
+      "Once the plan is approved, our developers build the application with the technologies that fit your project. We focus on core functionality, frontend and backend development, APIs, integrations, and critical security requirements, and we keep you informed at every step.",
     image:
       "/images/solutions/fitness/proces-icon-3.webp",
   },
@@ -99,7 +104,7 @@ export const processSteps = [
     id: 4,
     title: "Quality Assurance",
     description:
-      "Our QA specialists test the product on relevant devices, browsers, and operating systems prior to launch. Functionality, usability, performance, compatibility, and security are all checked, and problems are fixed before they negatively impact the end-user experience.",
+      "Our QA specialists test the product on relevant devices, browsers, and operating systems before launch. We check functionality, usability, performance, compatibility, and security, and fix problems before they affect your users.",
     image:
       "/images/solutions/fitness/proces-icon-4.webp",
   },
@@ -107,7 +112,7 @@ export const processSteps = [
     id: 5,
     title: "Launch and Deployment",
     description:
-      "We get the product ready for release after it passes testing and is approved by you. Depending on the project, this could entail enterprise server infrastructures, cloud configuration, web deployment, or submissions to mobile app stores.",
+      "After the product passes testing and you approve it, we prepare it for release. Depending on the project, this can include enterprise server setup, cloud configuration, web deployment, or App Store and Google Play submission.",
     image:
       "/images/solutions/fitness/proces-icon-5.webp",
   },
@@ -115,7 +120,7 @@ export const processSteps = [
     id: 6,
     title: "Ongoing Enhancement",
     description:
-      "Your application and whatever you get from us still need attention. Our team helps you stay consistent as your business grows and expands. Offering maintenance for security upgrades, performance monitoring, feature enhancement, and bug fixes.",
+      "After launch, your app still needs care. Our team helps it keep up as your business grows, with security updates, performance monitoring, new features, and bug fixes.",
     image:
       "/images/proces-icon-6.png",
   },
@@ -123,8 +128,8 @@ export const processSteps = [
 
 export const slides = [
   {
-    title: "Searching for a Development Team that actually gives a smart plan for growth?",
-    description1: `One-size-fits-all strategies don't work for all businesses. Most probably, your app needs various system integrations to improve the underlying software program.`,
+    title: "Searching for a Development Team That Actually Gives You a Smart Plan for Growth?",
+    description1: `One-size-fits-all strategies don't work for every business. Your app likely needs several system integrations to work well with your existing software.`,
     description2:
       ``,
 
@@ -148,18 +153,19 @@ export const slides = [
 
     ],
 
+    // SEO: baad mein file ka naam "app-development-company-los-angeles.webp" karein (public/images mein bhi aur yahan dono jagah)
     image:
       "/images/app-development-comapny-canada.webp",
 
     consultation:
-      "Schedule a free consultation today with Project Manager.",
+      "Schedule a free consultation today with a Project Manager.",
   },
 
   {
-    title: "Deliver 20+ successful mobile application services across the USA",
+    title: "Delivered 1,500+ Successful Projects for US Businesses",
 
     description1:
-      `Finding the right app development partner is hard. Your project needs a proper team that builds around your goals while boosting overall operations. Not just discussing on a random call or sharing a portfolio. That's why we get in the thick of things and promise to deliver high-quality apps that help your business grow faster. From the first scheduled call to post-launch support, our team is 24/7 in touch with you. Let's scroll below to read what you get from us:`,
+      `Finding the right app development partner is hard. Your project needs a team that builds around your goals and improves your overall operations. That's why we get hands-on and deliver high-quality apps that help your business grow faster. From the first call to post-launch support, our team stays in close contact with you. Here's what you get with us:`,
     description2:
       "",
     services: [
@@ -171,7 +177,7 @@ export const slides = [
         ],
       },
       {
-        title: "Cross platform Development",
+        title: "Cross-Platform Development",
         items: [
           "React Native Development Services",
           "Flutter App Development Services"
@@ -180,13 +186,13 @@ export const slides = [
       {
         title: "Software Development",
         items: [
-          "Microsoft .NET, Node JS, Python, Laravel, Angular",
+          "Microsoft .NET, Node.js, Python, Laravel, Angular",
         ],
       },
       {
         title: "AI Development",
         items: [
-          "Generative AI, Agentic AI, AI Agents, and more ",
+          "Generative AI, Agentic AI, AI Agents, and more",
         ],
       },
 
@@ -196,19 +202,22 @@ export const slides = [
       "/images/app-development-comapny-canada.webp",
 
     consultation:
-      "Schedule a free consultation today with Project Manager.",
+      "Schedule a free consultation today with a Project Manager.",
 
     note: "(We sign NDA)",
 
     buttonText: "Let's Talk",
   }
 ];
+
+// caseStudyUrl: each "View Case Study" button opens its own case study page.
+// Leave it "" if no case study page exists yet; the button then says "View Our Portfolio".
 export const portfolioSlides = [
   {
     heading: "Find the Right Fit for Your Next Project",
     title: "Supply Chain Management App",
     description:
-      "An entire supply chain is usually dragged down by manual alterations and communication breakdowns when procurement data is scattered across spreadsheets. This software for supply chain management was created to move crucial B2B transactions into a more structured online setting while structuring the overall management.",
+      "When procurement data is scattered across spreadsheets, manual errors and communication breakdowns slow down the entire supply chain. We built this supply chain management software to move critical B2B transactions into a structured online platform and simplify overall management.",
     features: [
       "A Centralized Hub for Chemical Procurement",
       "Procurement Workflows Designed for B2B Operations",
@@ -235,13 +244,14 @@ export const portfolioSlides = [
 
     image:
       "/images/chain-supply-management.png",
+    caseStudyUrl: "", // TODO: put this project's /case-study/... slug here
   },
 
   {
     heading: "Find the Right Fit for Your Next Project",
     title: "Manufacturing App Development",
     description:
-      "With over 40 years of film digitization, bending, and manufacturing experience, our customer required a digital solution that proved its dedication to operational effectiveness and quality. In order to associate industry experience with a more modern digital stance, we focus on supporting its established production processes with technology tailored to its business needs.",
+      "Our client brings over 40 years of experience in film conversion, extrusion, and manufacturing, and needed a digital solution that reflects its focus on quality and operational efficiency. We built technology tailored to its business that supports its established production processes and brings that industry experience into a modern digital setup.",
 
     features: [
       "Technology Built Around Manufacturing Operations",
@@ -274,12 +284,13 @@ export const portfolioSlides = [
 
     image:
       "/images/image_2024_08_05T07_26_10_247Z.png",
+    caseStudyUrl: "/case-study/manufacturing-app-development",
   },
   {
     heading: "Endeavors That Make Us Proud",
     title: "HRMS Development Solution",
     description:
-      "Using multiple platforms for hiring, interviewing, and onboarding could lead HR personnel to unnecessary work. DevApp Grid's HRMS solution was developed to consolidate crucial hiring and workforce operations into a single, easily accessible platform.",
+      "Using separate platforms for hiring, interviewing, and onboarding creates extra work for HR teams. DevApp Grid's HRMS solution brings key hiring and workforce operations into a single, easy-to-use platform.",
 
     features: [
       "Quick Job Posting and Vacancy Management",
@@ -293,98 +304,115 @@ export const portfolioSlides = [
         icon: "/icons/microsoft-sql-icn.webp",
       },
       {
-        name: "Azur",
+        name: "Azure",
         icon: "/images/Azure.png.webp",
       },
     ],
 
     image:
       "/images/erp1.png.webp",
+    caseStudyUrl: "", // TODO: put this project's /case-study/... slug here
   },
 
 ];
+
+// href: each card's "Learn more" link on the homepage
 export const services = [
   {
     image: "/images/home/Services_We_Offer_11.webp",
     title: "Custom Software Development",
     description:
-      `We support SaaS products, ERP and CRM systems, custom applications, and enterprise platforms to modernize their business. Our custom software development in the USA offers services with 100% security, fully integrated systems, high-end functionality, and scalability.`
+      `We build SaaS products, ERP and CRM systems, custom applications, and enterprise platforms that help businesses modernize. Our custom software development services in the USA deliver enterprise-grade security, fully integrated systems, high-end functionality, and scalability.`,
+    href: "/services-category/software-development",
   },
   {
     image: "/images/home/Services_We_Offer_2.webp",
     title: "AI Development",
     description:
-      `If you want to grow and evolve over time, you have to modernize your business along with industry trend changes. AI is a new era, and your business wants to change the old legacy. As an AI development agency, we help businesses automate workflows that balance their work and life. Offering AI agents, generative AI applications, and advanced intelligent chatbots.`
+      `To grow and stay competitive, your business has to keep up with industry change. AI is opening a new era, and many businesses need to move beyond legacy systems. As an AI development agency, we help businesses automate workflows and reduce manual work, with AI agents, generative AI applications, and advanced intelligent chatbots.`,
+    href: "/services-category/ai-development",
   },
   {
     image: "/images/home/Services_We_Offer_3.webp",
     title: "Web Development",
     description:
-      `We have a strong development team that works across the backend and frontend technologies built high end solutions that support your enterprise. Offering custom web applications, complex digital platforms, and responsive websites for all business ranges and industries.`
+      `Our strong development team works across backend and frontend technologies to build high-end solutions that support your business. We offer custom web applications, complex digital platforms, and responsive websites for businesses of every size and industry.`,
+    href: "/services-category/website-development",
   },
   {
     image: "/images/home/Services_We_Offer_4.webp",
     title: "Mobile App Development",
     description:
-      `In every scale business, there's one thing that is common: APP. Our professional mobile app developers cover all the development side in an easy way with no delays in your projects under robust security. Offering Android applications, Cross-platform development with React Native and Flutter, API integrations, user-friendly UI/UX, and native iOS applications.`    
+      `Every growing business needs an app. Our mobile app developers handle the full development process smoothly, without delays and with robust security. We offer native iOS and Android apps, cross-platform development with React Native and Flutter, API integrations, and user-friendly UI/UX.`,
+    href: "/services-category/mobile-app-development",
   },
   {
     image: "/images/home/Services_We_Offer_5.webp",
     title: "IT Staff Augmentation",
     description:
-      `If you need a single dedicated developer or full support for your entire project, just reach out. Our qualified IT staff augmentation services support organizations in extending their active development expertise with our specialist designers, QA engineers, developers, and technical team. Giving you fully flexible options that match your workflow.`   
+      `Whether you need a single dedicated developer or full support for your entire project, just reach out. Our IT staff augmentation services help you extend your in-house team with our specialist designers, QA engineers, developers, and technical experts, with flexible options that match your workflow.`,
+    href: "/services-details/it-staff-augmentation",
   },
   {
     image: "/images/home/Services_We_Offer_6.webp",
     title: "Cloud Consulting",
     description:
-      `Cloud decisions affect more than where your data lives. They influence application performance, operational costs, security, and how easily your business can scale. Our cloud consulting services help businesses plan cloud architecture, manage migrations, improve infrastructure, and optimize existing environments. We focus on practical cloud strategies that support reliable operations without adding unnecessary complexity.`
+      `Cloud decisions affect more than where your data lives. They influence application performance, operational costs, security, and how easily your business can scale. Our cloud consulting services help businesses plan cloud architecture, manage migrations, improve infrastructure, and optimize existing environments. We focus on practical cloud strategies that support reliable operations without adding unnecessary complexity.`,
+    href: "/services-details/devops-development",
   },
 ];
+
+// source: shown in the "Verified ___ review" alt text; image + verifiedImage must match the source
 export const testimonials = [
   {
     id: 1,
     name: "Elisha",
+    source: "Clutch",
     image:
       "/images/clutch-icon-1.png.webp",
     verifiedImage:
       "/images/clutch-icon.png.webp",
     review:
-      "Devapp Grid understood our product vision from day one and turned it into a polished, scalable mobile app. Communication was clear, timelines were well managed, and the final product exceeded our expectations.",
+      "DevApp Grid understood our product vision from day one and turned it into a polished, scalable mobile app. Communication was clear, timelines were well managed, and the final product exceeded our expectations.",
   },
   {
     id: 2,
     name: "Gregor I",
+    source: "Google",
     image:
       "/images/google-icon.png.webp",
     verifiedImage:
       "/images/google-logo-new.png.webp",
     review:
-      "We needed a reliable healthcare solution with strong security and a user-friendly experience. The Devappteam handled the development process professionally and delivered exactly what we needed",
+      "We needed a reliable healthcare solution with strong security and a user-friendly experience. The DevApp Grid team handled the development process professionally and delivered exactly what we needed.",
   },
   {
     id: 3,
     name: "Stephanie A",
+    source: "GoodFirms",
     image:
       "/images/good-firms-icon.png.webp",
     verifiedImage:
       "/images/good-firms-logo-new.png.webp",
     review:
-      "“The team helped us simplify a complex food delivery concept into an intuitive platform. Their technical expertise and attention to the customer experience made a noticeable difference",
+      "The team helped us simplify a complex food delivery concept into an intuitive platform. Their technical expertise and attention to the customer experience made a noticeable difference.",
   },
   {
     id: 4,
     name: "Dubie B",
+    source: "Google",
+    // icon was GoodFirms but the badge was Google; both now show Google. Change both to GoodFirms if the review is on GoodFirms.
     image:
-      "/images/good-firms-icon.png.webp",
+      "/images/google-icon.png.webp",
     verifiedImage:
       "/images/google-logo-new.png.webp",
     review:
-      "From MVP strategy to launch, Devapp Grid kept us focused on the features that actually mattered. Their team helped us move quickly without cutting corners on quality",
+      "From MVP strategy to launch, DevApp Grid kept us focused on the features that actually mattered. Their team helped us move quickly without cutting corners on quality.",
   },
   {
     id: 5,
     name: "Chris",
+    source: "Clutch",
     image:
       "/images/clutch-icon-1.png.webp",
     verifiedImage:

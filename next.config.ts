@@ -8,9 +8,11 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "www.devappgrid.com",
+        hostname: "devappgrid.com",
+        pathname: "/**",
       },
       {
+        // Temporary: remove once all images are moved off the staging server
         protocol: "https",
         hostname: "devappgrid.dev-staging.live",
         pathname: "/**",

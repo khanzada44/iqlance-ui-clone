@@ -72,9 +72,21 @@ const faqSchema = {
 // Homepage counters ke asli numbers (HTML mein yahi dikhenge)
 const STATS = { retention: 96, saas: 19, industries: 30, projectStart: 24 };
 
+// Industry cards -> industry pages (title must match utils/data "industries")
+const INDUSTRY_LINKS: Record<string, string> = {
+  "Wellness & Fitness": "/industry/wellness-fitness",
+  "Food & Restaurant": "/industry/food-restaurant",
+  "Real Estate": "/industry/real-estate",
+  Healthcare: "/industry/healthcare",
+  "E-commerce": "/industry/e-commerce",
+  Education: "/industry/education",
+  Logistics: "/industry/logistics",
+};
+
+const HIDDEN_INDUSTRIES = ["Oil & Gass"];
+
 export default function Home() {
   const [open, setOpen] = useState(-1);
-  // Asli numbers pehle se — Google aur bina-JS visitors ko "96%" nazar aaye, "0%" nahi
   const [retention, setRetention] = useState(STATS.retention);
   const [saas, setSaas] = useState(STATS.saas);
   const [industriess, setIndustriess] = useState(STATS.industries);
@@ -87,8 +99,6 @@ export default function Home() {
     const element = statsRef.current;
 
     if (!element) return;
-
-    // Agar counters abhi screen par nahi, to 0 se shuru karo (scroll par ginti chalegi)
     if (element.getBoundingClientRect().top > window.innerHeight) {
       setRetention(0);
       setSaas(0);
@@ -188,10 +198,10 @@ export default function Home() {
             <div className="relative z-10 mx-auto w-[92%] min-h-155 flex items-center">
               <div className="w-full lg:w-[58%] xl:w-[55%] py-16 lg:py-20">
                 <p className="text-white/90 text-sm sm:text-base md:text-lg font-medium mb-3">
-                  A premium Mobile App Development Company in Los Angeles that covers the full development cycle.
+                  DevApp Grid · A premium app development partner covering the full development cycle.
                 </p>
                 <h1 className="max-w-3xl text-3xl sm:text-4xl md:text-5xl lg:text-[52px] xl:text-[58px] font-bold italic leading-[1.08] mb-5 text-white">
-                  DevApp Grid - Mobile App Development Company
+                  Mobile App Development Company in Los Angeles
                 </h1>
                 <p className="max-w-1xl text-white/80 text-sm sm:text-base md:text-lg leading-relaxed">
                   DevApp Grid is one of the top mobile app development companies
@@ -227,7 +237,7 @@ export default function Home() {
 
         <div
           ref={statsRef}
-          className="max-w-7xl mx-auto w-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-4 md:gap-6 px-2 sm:px-4 py-6 sm:py-8 mt-10 mb-10"
+          className="max-w-7xl mx-auto w-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6 px-2 sm:px-4 py-6 sm:py-8 mt-10 mb-10"
         >
           <div className="text-center flex flex-col items-center justify-center">
             <div className="flex items-end gap-1">
@@ -260,16 +270,6 @@ export default function Home() {
 
           <div className="flex items-center justify-center">
             <Image
-              className="max-w-25 sm:max-w-32.5 lg:max-w-40 w-full h-auto object-contain"
-              src="/images/North-Dallas-Chamber-Logo.webp"
-              alt="North Dallas Chamber Logo"
-              width={200}
-              height={100}
-            />
-          </div>
-
-          <div className="flex items-center justify-center">
-            <Image
               className="w-14 sm:w-16 md:w-20 lg:w-24 h-auto object-contain"
               src="/images/iso-1080x675-1.webp"
               alt="ISO Certification"
@@ -298,13 +298,10 @@ export default function Home() {
 
               <span>+</span>
             </div>
-
             <p className="text-xs sm:text-sm text-black font-medium">
               Industries
             </p>
           </div>
-
-          {/* PROJECT START */}
           <div className="text-center flex flex-col items-center justify-center col-span-2 sm:col-span-1">
             <div className="flex items-end gap-1">
               <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-black">
@@ -377,9 +374,9 @@ export default function Home() {
                       />
 
                       <div className="mt-6 w-full text-center sm:mt-8 lg:text-left">
-                        <h3 className="text-lg font-bold leading-snug text-red-700 sm:text-xl">
+                        <p className="text-lg font-bold leading-snug text-red-700 sm:text-xl">
                           {slide.consultation}
-                        </h3>
+                        </p>
 
                         <p className="mt-2 text-sm text-black sm:text-base">
                           (We sign NDA)
@@ -437,9 +434,9 @@ export default function Home() {
                   Talk to a US-Based Technology Specialist About Your Project
                 </h2>
 
-                <h3 className="mt-5 sm:mt-6 text-2xl sm:text-3xl font-bold">
+                <p className="mt-5 sm:mt-6 text-2xl sm:text-3xl font-bold">
                   Travis H
-                </h3>
+                </p>
 
                 <p className="text-black text-base sm:text-lg mt-1">
                   IT Project Specialist, USA
@@ -448,8 +445,8 @@ export default function Home() {
                 <p className="mt-5 sm:mt-6 text-black  leading-7 sm:leading-8 text-base sm:text-lg">
                   With more than 10 years of experience, DevApp Grid has helped
                   businesses build, modernize, and scale technology platforms across
-                  AI, data, cloud, software engineering, and app development. Then
-                  what are you waiting for? Book a free call and scale your business.
+                  AI, data, cloud, software engineering, and app development. Book a
+                  free call and start scaling your business.
                 </p>
 
                 <div className="mt-6 sm:mt-8 flex justify-center lg:justify-start">
@@ -503,11 +500,11 @@ export default function Home() {
             </h2>
 
             <p className="mt-4 sm:mt-6 w-full text-sm sm:text-base md:text-lg text-black leading-5 sm:leading-9">
-              DevApp Grid brings all the capabilities under one roof to save you
-              from the hassle. As a leading custom software company in Los Angeles,
-              covering backend systems, MVPs, AI development, and mobile apps across
-              all the industries. We&apos;re one strong team, not a chain of
-              subcontractors. Our further ranges are listed below:
+              DevApp Grid brings every capability under one roof, so you don&apos;t
+              have to juggle vendors. As a leading custom software company in Los
+              Angeles, we cover backend systems, MVPs, AI development, and mobile
+              apps across industries. We&apos;re one strong team, not a chain of
+              subcontractors. Explore our services below:
             </p>
           </div>
         </div>
@@ -534,6 +531,20 @@ export default function Home() {
                 <p className="text-black leading-7 sm:leading-8 text-sm sm:text-base md:text-lg">
                   {service.description}
                 </p>
+
+                {service.href && (
+                  <Link
+                    href={service.href}
+                    className="group mt-5 inline-flex items-center gap-2 font-semibold text-red-700 hover:text-red-600"
+                  >
+                    Learn more
+                    <span className="sr-only"> about {service.title}</span>
+                    <ArrowRight
+                      size={16}
+                      className="transition-transform duration-300 group-hover:translate-x-1"
+                    />
+                  </Link>
+                )}
               </div>
             ))}
           </div>
@@ -601,10 +612,10 @@ export default function Home() {
                         ))}
                       </div>
                       <Link
-                        href="/portfolio"
+                        href={slide.caseStudyUrl || "/portfolio"}
                         className="group flex w-full items-center justify-center gap-3 bg-red-700 px-8 py-4 font-semibold text-white transition hover:bg-red-600 sm:w-fit"
                       >
-                        View Case Study
+                        {slide.caseStudyUrl ? "View Case Study" : "View Our Portfolio"}
                         <ArrowRight
                           size={18}
                           className="transition-transform duration-300 group-hover:translate-x-2"
@@ -658,14 +669,14 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-6 sm:gap-8 text-center lg:text-left">
             <div>
               <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-black leading-tight">
-                See how our team captures your concept
+                See How Our Team Turns Your Concept
                 <br className="hidden sm:block" />
-                Into an Innovative Product
+                into an Innovative Product
               </h2>
 
               <p className="mt-4 sm:mt-5 text-black text-base sm:text-lg leading-6 max-w-xl mx-auto lg:mx-0">
-                Our portfolio is self-explanatory. When choosing a trustworthy software and app development
-                company, businesses in the USA rely on such expertise and proficiency.
+                Our portfolio speaks for itself. When choosing a trustworthy software and app development
+                company, businesses across the USA look for proven expertise like this.
               </p>
             </div>
 
@@ -706,7 +717,7 @@ export default function Home() {
               <div className="flex items-center p-6 sm:p-8 lg:p-10">
                 <div>
                   <p className="text-base leading-relaxed text-black sm:text-lg md:text-xl">
-                    From scratch to the end, every engagement is staffed by senior full-stack, mobile, and cloud
+                    From kickoff to launch, every engagement is staffed by senior full-stack, mobile, and cloud
                     engineers, the same people you scoped with. Quality-Driven Engineering tracks 98.9% on-time
                     delivery; scope, timeline, and budget remain in line because they are consistently checked.
                     Integrate engineers into your team, manage a specialized pod, or give us complete control;
@@ -732,11 +743,10 @@ export default function Home() {
 
             {/* DESCRIPTION */}
             <p className="mx-auto mt-4 max-w-3xl text-base text-black sm:mt-5 sm:text-lg faq">
-              Not a random call, not a sales deck, check out our specific thing
-              that keeps your project from going sideways. Our designers and
-              developers aren&apos;t just experienced; they&apos;re certified,
-              driven, and genuinely obsessed with getting the details right. So,
-              don&apos;t let a good idea stay on paper.
+              No generic sales pitch. Here&apos;s what keeps your project on
+              track: our designers and developers aren&apos;t just experienced;
+              they&apos;re driven and genuinely obsessed with getting the details
+              right. Don&apos;t let a good idea stay on paper.
             </p>
             <div className="flex justify-center">
               <div className="mt-6 flex w-full max-w-3xl flex-col items-center justify-center gap-3 border border-red-300 px-4 py-4 text-sm sm:mt-8 sm:px-6 sm:py-5 sm:text-base md:flex-row md:text-lg">
@@ -768,7 +778,7 @@ export default function Home() {
                       WebkitMaskSize: "contain",
                     }}
                   />
-                  USA: <a href="tel:+18669788570" className="font-bold hover:text-red-600">+1 (866) 978-8570</a>,{" "}<a href="tel:+13237477192" className="font-bold hover:text-red-600">+1 (323) 747-7192</a>
+                  USA: <a href="tel:+18669788570" className="font-bold hover:text-red-600">+1 (866) 978-8570</a>
                 </span>
               </div>
             </div>
@@ -789,14 +799,14 @@ export default function Home() {
 
         <div className="max-w-5xl mx-auto text-center sm:mt-14 px-3 mb-10 mt-20">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-black">
-            Hire Our Mobile App Developers &amp; Software Development Teams.
+            Hire Our Mobile App Developers &amp; Software Development Teams
           </h2>
 
           <p className="mt-4 sm:mt-6 text-black  text-sm sm:text-base md:text-lg leading-7 sm:leading-8">
             We choose the best technology for your particular requirements rather than the one we just
             happen to work with. One custom software development company, not a network of suppliers,
-            should handle everything from the initial architecture choice to legacy upgrading. Let&apos;s
-            know more about us:
+            should handle everything from the initial architecture choice to legacy upgrades. Here&apos;s
+            how you can work with us:
           </p>
         </div>
         <section className="mb-10 max-w-7xl mx-auto px-4">
@@ -832,7 +842,7 @@ export default function Home() {
                   </div>
                   <div className="flex">
                     <Link
-                      href="/lets-talk"
+                      href={service.href || "/lets-talk"}
                       className="group mt-6 sm:mt-8 bg-red-700 text-white px-6 py-3 font-semibold flex items-center justify-center gap-3 hover:bg-red-600 transition w-full sm:w-auto"
                     >
                       <span>{service.button || "Hire Now"}</span>
@@ -852,9 +862,9 @@ export default function Home() {
             Our Easy Development Process
           </h2>
           <p className="max-w-5xl mx-auto text-center text-black mt-5 sm:mt-6 leading-5 sm:leading-8 text-sm sm:text-base font-semibold">
-            A development timeline cannot be sufficient for a project to be profitable. At any major step,
-            the company must have smart decision-making capability and consistent interaction. This is how
-            we develop your concept from a first call to a functional digital product.
+            A timeline alone doesn&apos;t make a project successful. Every major step needs smart decisions
+            and consistent communication. This is how we take your concept from a first call to a working
+            digital product.
           </p>
         </div>
         <section className="mt-20">
@@ -955,7 +965,7 @@ export default function Home() {
                       </span>
                       <img
                         src={item.verifiedImage}
-                        alt="Verified Google review"
+                        alt={`Verified ${item.source} review`}
                         className="h-7 object-contain"
                         onError={(e) => {
                           (e.target as HTMLImageElement).src =
@@ -991,7 +1001,7 @@ export default function Home() {
             </h2>
             <p className="text-xl text-gray-900">
               Need extra expertise or a dedicated team? Our developers, designers, and QA specialists work
-              smoothly and 24/7 with you to deliver authentic iOS app development services, web, software
+              closely with you to deliver reliable iOS and Android app development, web and software
               development, and AI solutions.
             </p>
           </div>
@@ -1043,7 +1053,7 @@ export default function Home() {
               Ready to Get Started?
             </h2>
             <p className="text-sm md:text-base text-black max-w-2xl mb-8 leading-relaxed faq">
-              Send your Requirements on
+              Send your requirements to
             </p>
             <div className="w-full max-w-2xl bg-red-50 border border-red-300  py-4 px-6 mb-8 shadow-xs">
               <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm md:text-base font-bold text-gray-900">
@@ -1083,13 +1093,7 @@ export default function Home() {
                     href="tel:+18669788570"
                     className="hover:text-red-600 transition-colors"
                   >
-                    +1 (866) 978-8570,
-                  </a>
-                  <a
-                    href="tel:+13237477192"
-                    className="hover:text-red-600 transition-colors"
-                  >
-                    +1 (323) 747-7192
+                    +1 (866) 978-8570
                   </a>
                 </div>
               </div>
@@ -1115,17 +1119,19 @@ export default function Home() {
             </h2>
 
             <p className="max-w-6xl mx-auto text-center  mt-4 sm:mt-6 leading-7 sm:leading-8 text-sm sm:text-base">
-              Conventional solutions aren&apos;t what the people at DevApp Grid believe in. As all industries
-              confront conundrum difficulties, we design technologies to meet industry standards. We provide
-              sophisticated web apps and custom software development solutions customized to real-world needs.
-
+              At DevApp Grid, we don&apos;t believe in one-size-fits-all solutions. Every industry faces unique
+              challenges, so we design technology that meets its standards and builds web apps, mobile apps,
+              and custom software around real-world needs.
             </p>
 
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-1 mt-8 sm:mt-12">
-              {industries.map((item, index) => (
-                <div
+              {industries
+                .filter((item) => !HIDDEN_INDUSTRIES.includes(item.title))
+                .map((item, index) => (
+                <Link
                   key={index}
-                  className="relative h-40 sm:h-56 md:h-72 overflow-hidden group cursor-pointer"
+                  href={INDUSTRY_LINKS[item.title] || "/services"}
+                  className="relative block h-40 sm:h-56 md:h-72 overflow-hidden group cursor-pointer"
                 >
                   <Image
                     src={item.bgImage}
@@ -1149,7 +1155,7 @@ export default function Home() {
                   <h3 className="absolute bottom-3 sm:bottom-6 left-1/2 -translate-x-1/2 text-white font-bold text-sm sm:text-lg md:text-xl text-center w-full px-2">
                     {item.title}
                   </h3>
-                </div>
+                </Link>
               ))}
             </div>
           </div>
@@ -1158,14 +1164,13 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <div className="bg-red-50 p-6 sm:p-8 md:p-12 text-center lg:text-left">
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold leading-tight">
-                Schedule an Interview & Get a Free Trial
+                Book a Call &amp; Get a 7-Day Free Trial
               </h2>
 
               <p className="text-black text-sm sm:text-base md:text-lg leading-7 sm:leading-8 mt-4 sm:mt-6">
-                Have the next brilliant idea? Let&apos;s make it happen. Engage
-                with our reputable, passionate developers who are ready to execute
-                your vision without taking any risks. Book a 7-day free trial and
-                see the difference yourself.
+                Have the next brilliant idea? Let&apos;s make it happen. Work
+                with experienced developers who turn your vision into a working
+                product. Book a 7-day free trial and see the difference yourself.
               </p>
 
               <div className="flex justify-center lg:justify-start mt-8">
@@ -1288,7 +1293,7 @@ export default function Home() {
                     WebkitMaskSize: "contain",
                   }}
                 ></div>
-                USA: <a href="tel:+18669788570" className="font-bold hover:text-red-600">+1 (866) 978-8570</a>,{" "}<a href="tel:+13237477192" className="font-bold hover:text-red-600">+1 (323) 747-7192</a>
+                USA: <a href="tel:+18669788570" className="font-bold hover:text-red-600">+1 (866) 978-8570</a>
               </span>
             </div>
 
@@ -1316,9 +1321,7 @@ export default function Home() {
             <p className="mt-5 text-center text-[17px] text-black w-full mx-auto">
               Have questions about working with DevApp Grid? Here are some quick answers to help you understand our
               development process, services, and how we can support your project. Still have questions? Reach out
-              to our team and we’ll be happy to discuss your requirements. To understand how to choose a
-              software development company, evaluate technical expertise, relevant portfolio work,
-              communication, security, development process, scalability, and support.
+              to our team and we&apos;ll be happy to discuss your requirements.
             </p>
           <div className="mt-12 space-y-4">
             {faqs_home_data.map((faq, index) => {
