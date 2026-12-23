@@ -5,6 +5,6 @@ export const metadata = {
   description: "A social network development company building community and social media apps with feeds, chat, groups and moderation that keep users coming back.",
   alternates: { canonical: "/solutions/social-networking" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <Socialmedia />;
 }

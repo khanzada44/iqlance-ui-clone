@@ -5,6 +5,6 @@ export const metadata = {
     "Tell us about your project and receive a tailored quote from DevAppGrid. Our experts deliver scalable mobile, web, and software solutions designed around your business goals.",
   alternates: { canonical: "/request-a-quote" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <Requestquote />;
 }

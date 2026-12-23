@@ -5,6 +5,6 @@ export const metadata = {
   description: "Ride hailing platform development with rider, driver and admin apps, live tracking and multiple payment options. Launch your taxi app with us.",
   alternates: { canonical: "/solutions/taxi-booking" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <Taxi />;
 }

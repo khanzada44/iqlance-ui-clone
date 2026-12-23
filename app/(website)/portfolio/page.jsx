@@ -1,7 +1,7 @@
 import Portfolio from "../../components/pages/portfolio/page";
 import { categoriesWithPortfolio } from "../../../services/all-sub-categories";
 
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 
 export const metadata = {
   title: { absolute: "App Development Portfolio & Case Studies | DevApp Grid" },

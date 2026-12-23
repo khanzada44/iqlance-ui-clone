@@ -263,7 +263,7 @@ export const caseStudies = [
   {
     title: "Immigration Management Software",
     description:
-      "At Devapp Grid this is the first step towards not only building an app but also a client-developer relationship that lasts for long. The client in this stage describes his ideas to the developers on which they can build.",
+      "At DevApp Grid this is the first step towards not only building an app but also a client-developer relationship that lasts for long. The client in this stage describes his ideas to the developers on which they can build.",
     bgColor: "#c5edff",
     image:
       "/images/immigration-software-slider-2.png",
@@ -343,7 +343,7 @@ export const faqsData = [
   {
     question: "Is post-launch app maintenance always available?",
     answer:
-      "At Devapp Grid, we have support professionals who focus entirely on post-launch support for companies. Contact the support team whenever.",
+      "At DevApp Grid, we have support professionals who focus entirely on post-launch support for companies. Contact the support team whenever.",
   },
 ];
 

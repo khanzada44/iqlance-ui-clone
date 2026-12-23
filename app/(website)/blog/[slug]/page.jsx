@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import BlogDetail from "../../../components/pages/blog/BlogDetail";
 import { blogs, blogList } from "../../../components/pages/blog/data"; // posts + listing cards
 
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 
 /* Slug saaf karo: "/blog/abc/", " ABC ", "abc%20" sab "abc" ban jayen */
 const normSlug = (s) => {

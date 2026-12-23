@@ -722,8 +722,8 @@ export default function DatingApp() {
                         WebkitMaskSize: "contain",
                       }}
                     ></div>
-                    <a href="mailto:info@devappgrid.com" className="font-medium text-sm sm:text-base hover:text-red-700">
-                      info@devappgrid.com
+                    <a href="mailto:info@DevAppgrid.com" className="font-medium text-sm sm:text-base hover:text-red-700">
+                      info@DevAppgrid.com
                     </a>
                   </div>
 
@@ -860,8 +860,8 @@ export default function DatingApp() {
                         WebkitMaskSize: "contain",
                       }}
                     ></div>
-                    <a href="mailto:info@devappgrid.com" className="font-medium text-sm sm:text-base hover:text-red-700">
-                      info@devappgrid.com
+                    <a href="mailto:info@DevAppgrid.com" className="font-medium text-sm sm:text-base hover:text-red-700">
+                      info@DevAppgrid.com
                     </a>
                   </div>
 
@@ -1209,8 +1209,8 @@ export default function DatingApp() {
                         WebkitMaskSize: "contain",
                       }}
                     ></div>
-                    <a href="mailto:info@devappgrid.com" className="font-medium text-sm sm:text-base hover:text-red-700">
-                      info@devappgrid.com
+                    <a href="mailto:info@DevAppgrid.com" className="font-medium text-sm sm:text-base hover:text-red-700">
+                      info@DevAppgrid.com
                     </a>
                   </div>
 

@@ -87,7 +87,7 @@ export default function ThankYouPage() {
 
                     <div className="space-y-4 text-sm">
                       <a
-                        href="mailto:info@devappgrid.com"
+                        href="mailto:info@DevAppgrid.com"
                         className="flex items-start gap-3 p-3 rounded-lg bg-white border border-gray-200/60 hover:border-red-300 transition-colors group"
                       >
                         <div
@@ -104,7 +104,7 @@ export default function ThankYouPage() {
                         <div className="overflow-hidden">
                           <p className="text-xs font-medium text-gray-500">Email Us</p>
                           <p className="font-semibold text-gray-800 text-xs sm:text-sm truncate">
-                            info@devappgrid.com
+                            info@DevAppgrid.com
                           </p>
                         </div>
                       </a>

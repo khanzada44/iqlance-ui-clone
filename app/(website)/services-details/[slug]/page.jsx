@@ -2,7 +2,7 @@ import { cache } from "react";
 import ServicesDetails from "../../../components/pages/services-details/page";
 import { getServicesData } from "@/lib/navigation-data";
 import { serviceCategorieBySlug } from "../../../../services/all-sub-categories";
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 
 /* ---------- SEO: har service page ka meta title aur description ----------
    Yahan likha title/description backend ke meta_title/meta_description se pehle lagta hai.

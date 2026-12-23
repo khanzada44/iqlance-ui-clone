@@ -62,7 +62,7 @@ export const ServiceSectionData = [
   title: "Elevate Your Business with Custom Logistics App Development",
 
   description:
-    "At Devapp Grid, we understand that staying ahead in today's competitive logistics market means having the right technology in place. Our team builds logistics app solutions that give your business a real edge, helping you streamline operations and outperform the competition.",
+    "At DevApp Grid, we understand that staying ahead in today's competitive logistics market means having the right technology in place. Our team builds logistics app solutions that give your business a real edge, helping you streamline operations and outperform the competition.",
 
   features: [
     "Saves you valuable time and money",
@@ -352,7 +352,7 @@ export const faqsData = [
   {
     question: "Is post-launch app maintenance always available?",
     answer:
-      "At Devapp Grid, we have support professionals who focus entirely on post-launch support for companies. Contact the support team whenever.",
+      "At DevApp Grid, we have support professionals who focus entirely on post-launch support for companies. Contact the support team whenever.",
   },
 ];
 

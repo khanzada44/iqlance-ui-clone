@@ -5,6 +5,6 @@ export const metadata = {
     alternates: { canonical: "/industry/e-commerce" },
 };
 
-export default function Devapp() {
+export default function DevApp() {
   return <Ecommerce />;
 }

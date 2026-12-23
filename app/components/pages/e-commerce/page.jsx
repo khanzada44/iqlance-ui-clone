@@ -74,8 +74,8 @@ function ContactLinks() {
             WebkitMaskSize: "contain",
           }}
         ></div>
-        <a href="mailto:info@devappgrid.com" className="font-medium text-sm sm:text-base hover:text-red-600">
-          info@devappgrid.com
+        <a href="mailto:info@DevAppgrid.com" className="font-medium text-sm sm:text-base hover:text-red-600">
+          info@DevAppgrid.com
         </a>
       </div>
 

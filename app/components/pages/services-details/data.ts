@@ -924,7 +924,7 @@ stats: [
       "The right developers don’t just turn requirements into code; they question what can be improved. Our PWA developers look at your product from both technical and business perspectives, helping identify smarter ways to structure features, simplify user journeys, and make better use of web capabilities.",
       "Whether you’re validating a new PWA idea, modernizing an existing platform, or adding specialized expertise to your in-house team, you can bring us in where we create the most value. You bring the challenge. We bring the people, technology, and experience to solve it.",
     ],
-    image: "/images/app-idea-devapp.jpg",
+    image: "/images/app-idea-DevApp.jpg",
     imageAlt: "PWA development team at DevApp Grid",
   },
 
@@ -1700,7 +1700,7 @@ stats: [
   whyChoose: {
     title: "Why Choose Our MVP App Development Services?",
     text: "Your first product doesn't need every feature; it needs the right ones. We help you test your idea with a focused MVP, learn from real users, and make confident product decisions before committing to a larger investment. From startups and SMBs to established businesses across the USA, our MVP team turns product concepts into lean, purposeful applications built around the core user journey. You stay involved throughout the process while we handle the strategy, design, development, and launch. Whether you're planning a mobile MVP, web MVP, or hybrid product, we shape the build around your vision, audience, and timelines so you can launch smarter, learn faster, and scale with purpose.",
-    image: "/images/app-idea-devapp.jpg",
+    image: "/images/app-idea-DevApp.jpg",
     imageAlt: "MVP app development services",
   },
 
@@ -1983,7 +1983,7 @@ stats: [
 };
 const hybridappdevelopment: ServicePage = {
   hero: {
-    h1: "Hybrid App Development Services by Devapp Grid",
+    h1: "Hybrid App Development Services by DevApp Grid",
     h2: "Build a Cross-Platform Mobile App That Works Seamlessly on iOS and Android",
     text: "Our React Native development services cover strategy, modern web engineering, backend integration, QA, release preparation, and maintenance. We design, build, and deliver cross-platform apps that don't just launch; they perform. In today's mobile-first world, skipping a mobile app isn't just risky, it's a fast way to fall behind competitors who already have one. No matter where your business operates, a well-built React Native app, backed by developers who actually know what they're doing, can genuinely transform how customers find and engage with you. As a leading React Native development company in the USA, we bring cutting-edge technology to every app we build, offering full-scale React Native development services to businesses and brands worldwide. Our in-house team of developers has the experience to build custom apps for anyone, from scrappy startups to established enterprises, all tailored to fit exactly what each business needs.",
     points: [
@@ -3861,7 +3861,7 @@ stats: [
       "Every MVP development project we take on starts with a focused discovery process. We work with you to identify your core user, define the one problem your product must solve, and strip the feature list down to what actually matters. Then we build it cleanly, quickly, and with scale in mind from the first day.",
       "Whether you are a startup founder validating a concept or an experienced product leader testing a new market, our MVP software development agency delivers a product you can put in front of actual users, real investors, and real stakeholders with confidence. We do not just write code; we help you make the right product decisions at every step.",
     ],
-    image: "/images/app-idea-devapp.jpg",
+    image: "/images/app-idea-DevApp.jpg",
     imageAlt: "Custom MVP software development agency",
   },
 
@@ -4487,7 +4487,7 @@ stats: [
       "Your business runs on relationships, and the right CRM system can change how you manage every single one. We go beyond off-the-shelf tools. As a trusted CRM software development company, we build systems that match how your team actually works. From sales pipelines and contact management to automated follow-ups and reporting dashboards, every feature is designed around your users. Our certified developers take the time to understand your process before writing a single line of code, which means you get a CRM that your team actually wants to use, not one they work around.",
       "We offer custom software development services across various industries, including healthcare CRM software development, real estate CRM software development, finance, retail, and logistics. Our USA-based team has worked with startups, SMBs, and enterprises, each with different needs, different data, and different goals. No matter where you are in your CRM journey, we help you move forward with clarity. From replacing spreadsheets with a scalable system to integrating your CRM with your existing tools, we make the process straightforward and the outcome measurable.",
     ],
-    image: "/images/app-idea-devapp.jpg",
+    image: "/images/app-idea-DevApp.jpg",
     imageAlt: "Trusted CRM software development company",
   },
 
@@ -4875,7 +4875,7 @@ stats: [
       "DevApp Grid is a trusted name in software solutions in the USA that prioritizes the safety and security of our clients, as we back every project with a signed NDA. Moreover, our certified USA-based development team ensures a fully transparent delivery process.",
       "Having comprehensive technical expertise and a business-first mindset, we ensure your ERP investment drives real value by streamlining operations, reducing costs, and staying competitive in a dynamic market.",
     ],
-    image: "/images/app-idea-devapp.jpg",
+    image: "/images/app-idea-DevApp.jpg",
     imageAlt: "Custom ERP software development company USA",
   },
 
@@ -10623,7 +10623,7 @@ stats: [
   whyChoose: {
     title: "Why Choose DevApp Grid for Power BI Development?",
     text: "DevApp Grid is committed to helping organizations make better use of their data through reliable Power BI development and consulting services. Our experienced specialists understand modern data environments, development practices, and business intelligence requirements, enabling us to create solutions that address real-world challenges. We stay closely connected with our clients throughout every engagement, adapting our approach as their business requirements evolve and ensuring the final solution supports their long-term goals. At DevApp Grid, transparent communication is an essential part of our development approach. We provide regular updates and maintain clear collaboration from planning through delivery, regardless of your location. Our focus on quality, flexibility, and client satisfaction makes us a dependable choice for businesses seeking Power BI expertise. Leverage the capabilities of Power BI consulting and transform your business data into actionable intelligence. With DevApp Grid, you can build a stronger foundation for faster, smarter, and more informed business decisions.",
-    image: "/images/Devapp-for-power-bI-developments.jpg",
+    image: "/images/DevApp-for-power-bI-developments.jpg",
     imageAlt: "DevApp Grid for Power BI development",
   },
 

@@ -485,7 +485,7 @@ export default function Home() {
                 <div className="flex gap-6 sm:gap-8 mt-8 sm:mt-10 text-2xl sm:text-3xl text-[#184A8B] justify-center lg:justify-start">
                   <i className="ri-linkedin-fill" aria-hidden="true"></i>
                   <i className="ri-twitter-x-line" aria-hidden="true"></i>
-                  <a href="mailto:info@devappgrid.com" aria-label="Email DevApp Grid">
+                  <a href="mailto:info@DevAppgrid.com" aria-label="Email DevApp Grid">
                     <i className="ri-mail-fill" aria-hidden="true"></i>
                   </a>
                   <i className="ri-share-line" aria-hidden="true"></i>
@@ -762,7 +762,7 @@ export default function Home() {
                       WebkitMaskSize: "contain",
                     }}
                   />
-                  <a href="mailto:info@devappgrid.com" className="hover:text-red-600">info@devappgrid.com</a>
+                  <a href="mailto:info@DevAppgrid.com" className="hover:text-red-600">info@DevAppgrid.com</a>
                 </span>
 
                 <span className="block"></span>
@@ -1058,7 +1058,7 @@ export default function Home() {
             <div className="w-full max-w-2xl bg-red-50 border border-red-300  py-4 px-6 mb-8 shadow-xs">
               <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm md:text-base font-bold text-gray-900">
                 <a
-                  href="mailto:info@devappgrid.com"
+                  href="mailto:info@DevAppgrid.com"
                   className="inline-flex items-center gap-1.5 hover:text-red-600  transition-colors"
                 >
                   <div
@@ -1072,7 +1072,7 @@ export default function Home() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  <span>info@devappgrid.com</span>
+                  <span>info@DevAppgrid.com</span>
                 </a>
 
                 <span className="text-gray-900 font-normal">or</span>
@@ -1276,7 +1276,7 @@ export default function Home() {
                     WebkitMaskSize: "contain",
                   }}
                 ></div>
-                <a href="mailto:info@devappgrid.com" className="hover:text-red-600">info@devappgrid.com</a>
+                <a href="mailto:info@DevAppgrid.com" className="hover:text-red-600">info@DevAppgrid.com</a>
               </span>
 
               <span className="hidden md:block">or</span>

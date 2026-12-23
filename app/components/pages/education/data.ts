@@ -110,7 +110,7 @@ export const portfolioSlides = [
     heading: "",
     title: "Commercial Movers",
     description:
-      "Devapp Grid created the commercial movers app, a comprehensive business management platform to solve staffing challenges. This platform provides access to a vetted network of mobile movers and dynamic pricing models. Our technology helps moving companies expand seamlessly and efficiently across projects and regions.",
+      "DevApp Grid created the commercial movers app, a comprehensive business management platform to solve staffing challenges. This platform provides access to a vetted network of mobile movers and dynamic pricing models. Our technology helps moving companies expand seamlessly and efficiently across projects and regions.",
 
     features: [
       "Access vetted mobile movers",
@@ -122,12 +122,12 @@ export const portfolioSlides = [
     technologies: [
       {
         name: "Flutter",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/08/Flutter.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/08/Flutter.png.webp",
       },
     ],
 
     image:
-      "https://www.Devapp.com/wp-content/uploads/2024/08/chain-supply-management.png.webp",
+      "https://www.DevApp.com/wp-content/uploads/2024/08/chain-supply-management.png.webp",
   },
 
   {
@@ -146,12 +146,12 @@ export const portfolioSlides = [
     technologies: [
       {
         name: "React Native",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/08/React.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/08/React.png.webp",
       },
     ],
 
     image:
-      "https://www.Devapp.com/wp-content/uploads/2024/08/image_2024_08_05T07_26_10_247Z.png.webp",
+      "https://www.DevApp.com/wp-content/uploads/2024/08/image_2024_08_05T07_26_10_247Z.png.webp",
   },
   {
     heading: "",
@@ -169,20 +169,20 @@ export const portfolioSlides = [
     technologies: [
       {
         name: "SQL",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
       },
       {
         name: "microsoft-net",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
       },
       {
         name: "Azur",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/07/Azure.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/07/Azure.png.webp",
       },
     ],
 
     image:
-      "https://www.Devapp.com/wp-content/uploads/2024/05/erp1.png.webp",
+      "https://www.DevApp.com/wp-content/uploads/2024/05/erp1.png.webp",
   },
   {
     heading: "",
@@ -202,20 +202,20 @@ export const portfolioSlides = [
     technologies: [
       {
         name: "SQL",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
       },
       {
         name: "microsoft-net",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/08/microsoft-sql-icn.png.webp",
       },
       {
         name: "Azur",
-        icon: "https://www.Devapp.com/wp-content/uploads/2024/07/Azure.png.webp",
+        icon: "https://www.DevApp.com/wp-content/uploads/2024/07/Azure.png.webp",
       },
     ],
 
     image:
-      "https://www.Devapp.com/wp-content/uploads/2024/05/erp1.png.webp",
+      "https://www.DevApp.com/wp-content/uploads/2024/05/erp1.png.webp",
   },
 
 ];
@@ -476,14 +476,14 @@ export const services = [
       "/images/custom-dp-icn.png",
     title: " Agile Development ",
     description:
-      "At Devapp Grid, we don’t believe in stagnation. To put it another way, we stay up with current developments and technology, eliminate duplicate alternatives, and continually enhance our abilities and application development ideas.",
+      "At DevApp Grid, we don’t believe in stagnation. To put it another way, we stay up with current developments and technology, eliminate duplicate alternatives, and continually enhance our abilities and application development ideas.",
   },
   {
     image:
       "/images/easy-commution-icn.png",
     title: "Easy Communication",
     description:
-      "At any moment, contact our team at the Devapp Grid app development business for a food app. For all of our clients, we are always accessible to answer questions and offer emergency solutions.",
+      "At any moment, contact our team at the DevApp Grid app development business for a food app. For all of our clients, we are always accessible to answer questions and offer emergency solutions.",
   },
   {
     image:
@@ -572,6 +572,6 @@ export const faqsData = [
   {
     question: "Is post-launch app maintenance always available?",
     answer:
-      "At Devapp Grid, we have support professionals who focus entirely on post-launch support for companies. Contact the support team whenever.",
+      "At DevApp Grid, we have support professionals who focus entirely on post-launch support for companies. Contact the support team whenever.",
   },
 ];

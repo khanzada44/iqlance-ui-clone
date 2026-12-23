@@ -360,7 +360,7 @@ export default function LandingPage() {
                   }`}
                 style={{ animationDelay: "500ms" }}
               >
-                Have a project in mind? Share your requirements with Devapp Grid and connect with
+                Have a project in mind? Share your requirements with DevApp Grid and connect with
                 experienced mobile app developers and software development
                 specialists who can help you define the right solution, timeline, and development strategy.
               </p>
@@ -721,7 +721,7 @@ export default function LandingPage() {
               </h1>
             </div>
             <p className="mx-auto mt-3 max-w-290 text-[11px] leading-[1.8] text-gray-700 sm:text-[12px] lg:text-[19px]">
-              Devapp Grid combines local expertise with global delivery to support businesses wherever they operate.
+              DevApp Grid combines local expertise with global delivery to support businesses wherever they operate.
               With a growing presence across key markets, our teams provide accessible, responsive,
               and high-quality mobile app development services,
               web, and software development services tailored to regional business needs.
@@ -736,7 +736,7 @@ export default function LandingPage() {
                   height={24}
                   className="h-6 w-6 object-contain"
                 />
-                Devapp Grid
+                DevApp Grid
               </div>
               <div className="flex items-center gap-1.5 text-[20px] font-semibold text-gray-800 sm:text-[20px]">
                 <Image
@@ -746,7 +746,7 @@ export default function LandingPage() {
                   height={24}
                   className="h-6 w-6 object-contain"
                 />
-                info@devappgrid.com
+                info@DevAppgrid.com
               </div>
               <div className="flex items-center gap-1.5 text-[20px] font-semibold text-gray-800 sm:text-[20px]">
                 <Image
@@ -1241,7 +1241,7 @@ export default function LandingPage() {
                       TALK TO US NOW
                     </p>
                     <p className="text-[14px] font-bold text-white truncate">
-                      info@devappgrid.com
+                      info@DevAppgrid.com
                     </p>
                   </div>
                 </div>
@@ -1421,7 +1421,7 @@ export default function LandingPage() {
                   </span>
                   <div className="flex items-center gap-3 text-gray-400 mt-3">
                     <a
-                      href="https://www.facebook.com/devappgrid"
+                      href="https://www.facebook.com/DevAppgrid"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gray-800 flex items-center justify-center hover:text-red-500 hover:border-red-500 transition-colors"
@@ -1430,7 +1430,7 @@ export default function LandingPage() {
                       <FaFacebookF size={14} />
                     </a>
                     <a
-                      href="https://www.instagram.com/devappgrids?stkn=MjRweWwyMGk2ODNw"
+                      href="https://www.instagram.com/DevAppgrids?stkn=MjRweWwyMGk2ODNw"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gray-800 flex items-center justify-center hover:text-red-500 hover:border-red-500 transition-colors"
@@ -1440,7 +1440,7 @@ export default function LandingPage() {
                     </a>
 
                     <a
-                      href="https://www.linkedin.com/company/devapp-grid"
+                      href="https://www.linkedin.com/company/DevApp-grid"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gray-800 flex items-center justify-center hover:text-red-500 hover:border-red-500 transition-colors"

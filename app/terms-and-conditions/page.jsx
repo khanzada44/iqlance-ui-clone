@@ -3,6 +3,6 @@ export const metadata = {
   title: "Terms-Conditions",
   description: "Learn more about APP GRID.",
 };
-export default function Devapp() {
+export default function DevApp() {
   return <TermsAndConditions />;
 }

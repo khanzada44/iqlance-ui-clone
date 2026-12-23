@@ -234,8 +234,8 @@ export default function ContactSection() {
               <div className="w-full">
                 <p className="mt-6 text-gray-700">
                   Share your project details at{" "}
-                  <a href="mailto:info@devappgrid.com" className="font-semibold hover:text-red-700">
-                    info@devappgrid.com
+                  <a href="mailto:info@DevAppgrid.com" className="font-semibold hover:text-red-700">
+                    info@DevAppgrid.com
                   </a>
                 </p>
 
@@ -506,8 +506,8 @@ export default function ContactSection() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  <a href="mailto:info@devappgrid.com" className="hover:text-red-700">
-                    info@devappgrid.com
+                  <a href="mailto:info@DevAppgrid.com" className="hover:text-red-700">
+                    info@DevAppgrid.com
                   </a>
                 </span>
 

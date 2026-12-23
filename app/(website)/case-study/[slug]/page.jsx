@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 import { caseStudies } from "./data";
 import CaseStudyTabs from "./CaseStudyTabs";
 
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 const BASE = "/case-study";
 
 export const dynamicParams = false;

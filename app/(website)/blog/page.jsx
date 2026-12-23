@@ -2,7 +2,7 @@ import Blog from "../../components/pages/blog/page"; // aap ka component path
 import { parseBlogs } from "../../components/pages/blog/blog-utils"; // "use client" file se NAHI
 import { getBlogs } from "@/services/blog";
 
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 export const metadata = {
   title: { absolute: "App Development Blog: Guides & Insights | DevApp Grid." },
   description:

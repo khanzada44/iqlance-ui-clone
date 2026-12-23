@@ -5,7 +5,7 @@ import { getServicesData } from "@/lib/navigation-data";
 // Wahi API jo component browser mein chala raha tha — ab build ke waqt server par chalegi
 import { serviceCategorieSlug } from "@/services/all-sub-categories";
 
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 const ROUTE_BASE = "/services-category";
 
 export const dynamicParams = false;
@@ -61,7 +61,7 @@ const getCategories = cache(async () => {
 
 const slugFromHref = (href) => (href ? href.split("/").filter(Boolean).pop() : null);
 
-// Canonical hamesha poora URL (https://devappgrid.com/...), bina www
+// Canonical hamesha poora URL (https://DevAppgrid.com/...), bina www
 function cleanPath(href, slug) {
   try {
     const p = new URL(href, SITE_URL).pathname.replace(/\/+$/, "");

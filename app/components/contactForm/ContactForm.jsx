@@ -179,7 +179,7 @@ export default function ContactForm() {
                     Email
                   </h4>
                   <p className="mt-1 font-bold text-gray-900 text-base break-all">
-                    info@devappgrid.com
+                    info@DevAppgrid.com
                   </p>
                 </div>
               </div>

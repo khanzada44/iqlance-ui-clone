@@ -12,7 +12,7 @@ export const bottomFeatures = [
   {
     title: "Secure payment",
     description:
-      "We at Devapp Mobile App Development Company USA. are particular about security, ensuring encrypted, malware, and firewall protection for all our solutions. Protect your personal data well with our support.",
+      "We at DevApp Mobile App Development Company USA. are particular about security, ensuring encrypted, malware, and firewall protection for all our solutions. Protect your personal data well with our support.",
   },
   {
     title: "Attractive UI + Unbeatable Performance",
@@ -31,7 +31,7 @@ export const slides = [
     image:"/images/on-demand-left-1.jpg",
     title: "Comprehensive App for Fitness Enthusiasts",
     description:
-      "We at Devapp offer you with a comprehensive mobile fitness app that comes with almost everything required by any fitness enthusiast to maintain his/her perfect body shape. Our health and fitness app helps you to schedule your workout, choose an appropriate diet plan, plays role as a running assistant and as a fitness coach, while offers workout videos, which you may follow in your gym or home.",
+      "We at DevApp offer you with a comprehensive mobile fitness app that comes with almost everything required by any fitness enthusiast to maintain his/her perfect body shape. Our health and fitness app helps you to schedule your workout, choose an appropriate diet plan, plays role as a running assistant and as a fitness coach, while offers workout videos, which you may follow in your gym or home.",
     points: [
       "Getting regular fitness sessions guided by experts of the fitness sector",
       "Schedule the fitness regime and get the necessary alerts",
@@ -46,7 +46,7 @@ export const slides = [
       "/images/on-demand-left-2.jpg",
     title: "Tracking of Calorie Intake Regularly",
     description:
-      "Our Devapp team is well aware that besides physical exercise, diet of a person has a prime role in achieving fitness goals, whether to get toned muscles and abs, loose extra body fat, increase muscular strength or anything else. Hence, we have developed nutrition app to allow our clients finding healthy food options or getting the necessary consultation solutions from experienced dieticians located in almost any part of the world.",
+      "Our DevApp team is well aware that besides physical exercise, diet of a person has a prime role in achieving fitness goals, whether to get toned muscles and abs, loose extra body fat, increase muscular strength or anything else. Hence, we have developed nutrition app to allow our clients finding healthy food options or getting the necessary consultation solutions from experienced dieticians located in almost any part of the world.",
     points: [
       "Check your calorie intake and compare it with burned calories",
       "Recommendations from an experienced nutritionist to follow an appropriate weight loss/muscle building diet plan",
@@ -177,7 +177,7 @@ export const portfolioSlides = [
     heading: "",
     title: "Immigration Management Software",
     description:
-      " At Devapp this is the first step towards not only building an app but also a client-developer relationship that lasts for long. The client in this stage describes his ideas to the developers on which they can build.",
+      " At DevApp this is the first step towards not only building an app but also a client-developer relationship that lasts for long. The client in this stage describes his ideas to the developers on which they can build.",
 
     features: [
       "Easy Operational Visibility",
@@ -547,7 +547,7 @@ export const services = [
       "/images/custom-dp-icn.png",
     title: " Agile Development ",
     description:
-      "Devapp focuses on the rapid delivery of projects with a seamless connection between all clients. Also, ensuring solid documentation for extensive support and training.",
+      "DevApp focuses on the rapid delivery of projects with a seamless connection between all clients. Also, ensuring solid documentation for extensive support and training.",
   },
   {
     image:
@@ -601,7 +601,7 @@ export const testimonials = [
     verifiedImage:
       "/images/clutch-icon.png.webp",
     review:
-      "The current sandbox product has demonstrated reliable performance and smooth navigation in initial testing, thanks to Devapp’s technical skills. Their willingness to incorporate feedback and consistent responsiveness continue to boost productivity.",
+      "The current sandbox product has demonstrated reliable performance and smooth navigation in initial testing, thanks to DevApp’s technical skills. Their willingness to incorporate feedback and consistent responsiveness continue to boost productivity.",
   },
   {
     id: 2,
@@ -611,7 +611,7 @@ export const testimonials = [
     verifiedImage:
       "/images.google-logo-new.png.webp",
     review:
-      "Devapp is absolutely a topmost company to avail web design and development. From past many months, I was roaming around in search of the best & reliable web development organization and then I found it as a true business partner.",
+      "DevApp is absolutely a topmost company to avail web design and development. From past many months, I was roaming around in search of the best & reliable web development organization and then I found it as a true business partner.",
   },
   {
     id: 3,
@@ -631,7 +631,7 @@ export const testimonials = [
     verifiedImage:
       "/images/good-firms-logo-new.png.webp",
     review:
-      "Devapp was a great team to work with. They were able to meet our timeline. They are great at technology, they know what they are doing. It has been a great experience overall.",
+      "DevApp was a great team to work with. They were able to meet our timeline. They are great at technology, they know what they are doing. It has been a great experience overall.",
   },
   {
     id: 5,
@@ -641,21 +641,21 @@ export const testimonials = [
     verifiedImage:
       "/images/clutch-icon.png.webp",
     review:
-      "Devapp’s mobile app received positive feedback from people that interacted with it in the development stage. Devapp communicated quickly, frequently, and over several different platforms.",
+      "DevApp’s mobile app received positive feedback from people that interacted with it in the development stage. DevApp communicated quickly, frequently, and over several different platforms.",
   },
 ];
 
 export const faqsData = [
   {
-    question: "What mobile app development services does Devapp Grid offer?",
+    question: "What mobile app development services does DevApp Grid offer?",
     answer:
-      "Devapp Grid provides end-to-end Mobile App Development for iOS, Android, Flutter, React Native, hybrid, Apple Watch, healthcare, food delivery, education, MVP, and cross-platform products. We also cover UI/UX design, API integration, testing, deployment, migration, analytics, security, and ongoing support.",
+      "DevApp Grid provides end-to-end Mobile App Development for iOS, Android, Flutter, React Native, hybrid, Apple Watch, healthcare, food delivery, education, MVP, and cross-platform products. We also cover UI/UX design, API integration, testing, deployment, migration, analytics, security, and ongoing support.",
     points: [],
   },
   {
     question: "How much does it cost to build a mobile app?",
     answer:
-      "The cost depends on features, platforms, design, backend complexity, integrations, security requirements, and timeline. Devapp reviews the scope first and provides an estimate based on the actual product requirements rather than a generic package.",
+      "The cost depends on features, platforms, design, backend complexity, integrations, security requirements, and timeline. DevApp reviews the scope first and provides an estimate based on the actual product requirements rather than a generic package.",
     points: [],
   },
   {
@@ -665,9 +665,9 @@ export const faqsData = [
     points: [],
   },
   {
-    question: "Can Devapp Grid build apps for both iOS and Android?",
+    question: "Can DevApp Grid build apps for both iOS and Android?",
     answer:
-      "Yes. Devapp Grid builds iOS and Android applications using native technologies and cross-platform frameworks such as Flutter and React Native. The technology choice is based on performance, device capabilities, budget, user experience, and long-term scalability.",
+      "Yes. DevApp Grid builds iOS and Android applications using native technologies and cross-platform frameworks such as Flutter and React Native. The technology choice is based on performance, device capabilities, budget, user experience, and long-term scalability.",
     points: [],
   },
   {
@@ -699,30 +699,30 @@ export const faqsData = [
   {
     question: "What is the app development process step by step?",
     answer:
-      "The app development process step by step typically includes discovery and requirements, UX/UI design, architecture and prototyping, development, quality assurance, deployment, analytics, and maintenance. Devapp keeps stakeholders involved through regular reviews and delivery checkpoints.",
+      "The app development process step by step typically includes discovery and requirements, UX/UI design, architecture and prototyping, development, quality assurance, deployment, analytics, and maintenance. DevApp keeps stakeholders involved through regular reviews and delivery checkpoints.",
     points: [],
   },
   {
-    question: "Does Devapp Grid build healthcare and food delivery apps?",
+    question: "Does DevApp Grid build healthcare and food delivery apps?",
     answer:
-      "Yes. Devapp Grid supports healthcare applications such as telemedicine, patient engagement, scheduling, monitoring, and healthcare operations. We also build food delivery and grocery platforms with ordering, payments, restaurant management, dispatch, tracking, notifications, and analytics.",
+      "Yes. DevApp Grid supports healthcare applications such as telemedicine, patient engagement, scheduling, monitoring, and healthcare operations. We also build food delivery and grocery platforms with ordering, payments, restaurant management, dispatch, tracking, notifications, and analytics.",
     points: [],
   },
   {
-    question: "Does Devapp Grid offer MVP development?",
+    question: "Does DevApp Grid offer MVP development?",
     answer:
-      "Yes. As an MVP app development company, Devapp helps teams define essential features, design the first release, develop and test the product, launch it, and use early feedback to guide future iterations. The goal is to validate the core idea without unnecessary scope.",
+      "Yes. As an MVP app development company, DevApp helps teams define essential features, design the first release, develop and test the product, launch it, and use early feedback to guide future iterations. The goal is to validate the core idea without unnecessary scope.",
     points: [],
   },
   {
-    question: "Can Devapp Grid migrate an existing app to React Native or Flutter?",
+    question: "Can DevApp Grid migrate an existing app to React Native or Flutter?",
     answer:
       "Yes. We assess the existing architecture, codebase, integrations, functionality, and product goals before creating a migration plan. The objective is to modernize the application while protecting important functionality and reducing disruption.",
     points: [],
   },
   {
     question:
-      "Does Devapp Grid handle APIs, cloud services, and third-party integrations?",
+      "Does DevApp Grid handle APIs, cloud services, and third-party integrations?",
     answer:
       "Yes. We integrate REST APIs, payment gateways, maps, Firebase, authentication, databases, social platforms, cloud services, and other third-party systems. We also provide cloud consulting services when architecture, migration, scalability, security, or cost optimization needs specialist planning.",
     points: [],

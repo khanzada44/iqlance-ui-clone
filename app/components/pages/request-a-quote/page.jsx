@@ -170,7 +170,7 @@ export default function ContactSection() {
                 </h1>
                 <p className="mt-6 text-black">
                   Share Your Project Details on{" "}
-                  <span className="font-semibold">info@devappgrid.com</span>
+                  <span className="font-semibold">info@DevAppgrid.com</span>
                 </p>
 
                 <div className="mt-6">
@@ -383,7 +383,7 @@ export default function ContactSection() {
               <h2 className="text-4xl font-bold">Our Office</h2>
 
               <p className="max-w-5xl mx-auto mt-6 text-black leading-8">
-                To better serve our clients, Devapp Grid has established a
+                To better serve our clients, DevApp Grid has established a
                 global presence, delivering innovative web, mobile, and software
                 development services with local expertise and worldwide reach.
               </p>
@@ -401,7 +401,7 @@ export default function ContactSection() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  Devapp
+                  DevApp
                 </span>
 
                 <span className="flex items-center gap-2">
@@ -416,7 +416,7 @@ export default function ContactSection() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  info@devappgrid.com
+                  info@DevAppgrid.com
                 </span>
 
                 <span className="flex items-center gap-2">

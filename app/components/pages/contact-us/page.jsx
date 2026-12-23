@@ -194,8 +194,8 @@ export default function ContactSection() {
 
             <p className="mt-4 sm:mt-6 text-black text-base sm:text-lg">
               Share Your Project Details on{" "}
-              <a href="mailto:info@devappgrid.com" className="font-semibold break-all hover:text-red-600">
-                info@devappgrid.com
+              <a href="mailto:info@DevAppgrid.com" className="font-semibold break-all hover:text-red-600">
+                info@DevAppgrid.com
               </a>
             </p>
 

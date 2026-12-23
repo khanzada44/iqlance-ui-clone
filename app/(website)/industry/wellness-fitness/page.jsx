@@ -4,6 +4,6 @@ export const metadata = {
   description: " Keep users engaged beyond the first workout. DevApp Grid builds fitness apps with tracking, memberships, bookings, and features that drive retention.",
   alternates: { canonical: "/industry/wellness-fitness" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <WellnessFitness />;
 }

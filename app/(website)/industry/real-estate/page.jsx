@@ -4,6 +4,6 @@ export const metadata = {
   description: "Turn property searches into real opportunities. DevApp Grid builds real estate apps with listings, search, communication, and lead-focused features.",
   alternates: { canonical: "/industry/real-estate" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <RealEstate />;
 }

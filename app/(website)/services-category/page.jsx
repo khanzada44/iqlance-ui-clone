@@ -1,4 +1,4 @@
 import ServicesCategory from "../../components/pages/services-category/page";
-export default function Devapp() {
+export default function DevApp() {
   return <ServicesCategory />;
 }

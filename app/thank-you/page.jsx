@@ -4,6 +4,6 @@ export const metadata = {
   title: "Thank You | DevApp Grid",
   
 };
-export default function Devapp() {
+export default function DevApp() {
   return <ThankYouPage />;
 }

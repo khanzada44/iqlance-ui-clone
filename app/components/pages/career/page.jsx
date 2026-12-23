@@ -16,9 +16,9 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 
-// ⚠️ Resume kis email par aaye. "hr@Devapp.com" kisi aur company ka domain tha.
-// Agar hr@devappgrid.com mailbox bana hua hai to yahan wo likh dein.
-const HR_EMAIL = "info@devappgrid.com";
+// ⚠️ Resume kis email par aaye. "hr@DevApp.com" kisi aur company ka domain tha.
+// Agar hr@DevAppgrid.com mailbox bana hua hai to yahan wo likh dein.
+const HR_EMAIL = "info@DevAppgrid.com";
 
 // FAQPage schema — wahi sawal jo page par dikh rahe hain
 const faqSchema = {
@@ -357,7 +357,7 @@ export default function Career() {
                     WebkitMaskSize: "contain",
                   }}
                 ></div>
-                <a href="mailto:info@devappgrid.com" className="hover:text-red-600">info@devappgrid.com</a>
+                <a href="mailto:info@DevAppgrid.com" className="hover:text-red-600">info@DevAppgrid.com</a>
               </span>
 
               <span className="hidden md:block">or</span>

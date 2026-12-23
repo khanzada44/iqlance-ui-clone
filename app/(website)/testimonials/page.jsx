@@ -4,6 +4,6 @@ export const metadata = {
   description: " See what clients say about working with DevApp Grid on mobile apps, custom software, and digital products from idea through launch.",
   alternates: { canonical: "/testimonials" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <Testimonials />;
 }

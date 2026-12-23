@@ -3,7 +3,7 @@
 // ("use client" wali file ka function server par call karo to Next error deta hai.)
 
 // Images abhi STAGING domain se aa rahi hain. Live uploads ka domain ho to yahan badal dein.
-export const IMAGE_BASE = "https://devappgrid.dev-staging.live/uploads/front/";
+export const IMAGE_BASE = "https://DevAppgrid.dev-staging.live/uploads/front/";
 
 export const blogImageUrl = (img) =>
   !img ? null : /^https?:\/\//i.test(img) ? img : `${IMAGE_BASE}${String(img).replace(/^\/+/, "")}`;

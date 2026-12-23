@@ -17,7 +17,7 @@ const faqSchema = {
   })),
 };
 
-export default function WhyDevapp() {
+export default function WhyDevApp() {
   const [open, setOpen] = useState(-1);
   return (
     <>
@@ -28,7 +28,7 @@ export default function WhyDevapp() {
       <div className="w-full  max-w-7xl mx-auto">
         <div className="mt-2 pt-2">
           <Image
-            src="/images/about/why-devapp/why-us-header-banner.webp"
+            src="/images/about/why-DevApp/why-us-header-banner.webp"
             alt="Why businesses choose DevApp Grid for app development"
             width={1200}
             height={800}
@@ -201,7 +201,7 @@ export default function WhyDevapp() {
             <div>
 
               <Image
-                src="/images/about/why-devapp/part-b-whyus.webp"
+                src="/images/about/why-DevApp/part-b-whyus.webp"
                 alt="DevApp Grid team planning a mobile app project"
                 width={1200}
                 height={800}
@@ -242,7 +242,7 @@ export default function WhyDevapp() {
           <div className="flex justify-center">
 
             <Image
-              src="/images/about/why-devapp/top-company-whyus.webp"
+              src="/images/about/why-DevApp/top-company-whyus.webp"
               alt="DevApp Grid, a leading app development company in the USA"
               width={1200}
               height={800}
@@ -332,7 +332,7 @@ export default function WhyDevapp() {
             <div className="w-full max-w-2xl bg-red-50 border border-red-400 rounded-sm py-4 px-6 mb-8 shadow-xs">
               <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm md:text-base font-bold text-black">
                 <a
-                  href="mailto:info@devappgrid.com"
+                  href="mailto:info@DevAppgrid.com"
                   className="inline-flex items-center gap-1.5  transition-colors"
                 >
                   <div
@@ -346,7 +346,7 @@ export default function WhyDevapp() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  <span>info@devappgrid.com</span>
+                  <span>info@DevAppgrid.com</span>
                 </a>
 
                 <span className="text-black font-normal">or</span>

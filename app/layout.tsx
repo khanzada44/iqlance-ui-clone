@@ -3,7 +3,7 @@ import Script from "next/script";
 import "./globals.css";
 import ZendeskWidget from "../app/components/ZendeskWidget/ZendeskWidget";
 
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -30,12 +30,12 @@ export const metadata: Metadata = {
 
 // Sirf woh profiles rakhein jo asal mein maujood hain (har link browser mein khol kar check karein)
 const SOCIAL_LINKS = [
-  "https://www.linkedin.com/company/devapp-grid",
-  "https://www.facebook.com/devappgrid",
-  "https://www.instagram.com/devappgrids",
-  "https://themanifest.com/company/devapp-grid",
-  // "https://clutch.co/profile/devapp-grid",       // profile ho to # hata dein
-  // "https://www.goodfirms.co/company/devapp-grid", // profile ho to # hata dein
+  "https://www.linkedin.com/company/DevApp-grid",
+  "https://www.facebook.com/DevAppgrid",
+  "https://www.instagram.com/DevAppgrids",
+  "https://themanifest.com/company/DevApp-grid",
+  // "https://clutch.co/profile/DevApp-grid",       // profile ho to # hata dein
+  // "https://www.goodfirms.co/company/DevApp-grid", // profile ho to # hata dein
 ].filter(Boolean);
 
 const organizationSchema = {
@@ -49,7 +49,7 @@ const organizationSchema = {
   slogan: "Apps Built to Grow Your Business",
   description:
     "DevApp Grid is a mobile app and software development company in Los Angeles building iOS, Android, web and AI products for US businesses.",
-  email: "info@devappgrid.com",
+  email: "info@DevAppgrid.com",
   telephone: "+1-866-978-8570",
   address: {
     "@type": "PostalAddress",

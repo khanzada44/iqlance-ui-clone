@@ -716,7 +716,7 @@ export default function Taxi() {
               <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm md:text-base font-bold text-black">
 
                 <a
-                  href="mailto:info@devappgrid.com"
+                  href="mailto:info@DevAppgrid.com"
                   className="inline-flex items-center gap-1.5 transition-colors"
                 >
                   <div
@@ -730,7 +730,7 @@ export default function Taxi() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  <span>info@devappgrid.com</span>
+                  <span>info@DevAppgrid.com</span>
                 </a>
 
                 <span className="text-black font-normal">or</span>
@@ -1225,7 +1225,7 @@ export default function Taxi() {
               <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm md:text-base font-bold text-black">
                 {/* Email link */}
                 <a
-                  href="mailto:info@devappgrid.com"
+                  href="mailto:info@DevAppgrid.com"
                   className="inline-flex items-center gap-1.5 transition-colors"
                 >
                   <div
@@ -1239,7 +1239,7 @@ export default function Taxi() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  <span>info@devappgrid.com</span>
+                  <span>info@DevAppgrid.com</span>
                 </a>
 
                 <span className="text-black font-normal">or</span>

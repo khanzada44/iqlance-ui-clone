@@ -5,6 +5,6 @@ export const metadata = {
   description: "A healthcare mobile app development company building HIPAA-ready telemedicine, patient portal and medical apps for US clinics and startups.",
   alternates: { canonical: "/industry/healthcare" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <Healthcare />;
 }

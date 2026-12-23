@@ -1,7 +1,7 @@
 
 import Manepage from "@/app/components/pages/home/page";
 
-const SITE_URL = "https://devappgrid.com";
+const SITE_URL = "https://DevAppgrid.com";
 
 const TITLE =
   "DevApp Grid | Mobile App Development Company in Los Angeles";

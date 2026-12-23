@@ -28,7 +28,7 @@ export const FooterSocial = ({ title = 'Follow us on' }: FooterSocialProps) => {
       </h3>
       <div className="flex gap-3">
         <a
-          href="https://www.facebook.com/devappgrid"
+          href="https://www.facebook.com/DevAppgrid"
           target="_blank"
           rel="noopener noreferrer"
           className="flex h-9 w-9 items-center justify-center rounded-full bg-[#000000] text-white transition hover:bg-red-700 hover:text-white"
@@ -37,7 +37,7 @@ export const FooterSocial = ({ title = 'Follow us on' }: FooterSocialProps) => {
           <FaFacebookF size={14} />
         </a>
         <a
-          href="https://www.linkedin.com/company/devapp-grid"
+          href="https://www.linkedin.com/company/DevApp-grid"
           target="_blank"
           rel="noopener noreferrer"
           className="flex h-9 w-9 items-center justify-center rounded-full bg-[#000000] text-white transition hover:bg-red-700 hover:text-white"
@@ -46,7 +46,7 @@ export const FooterSocial = ({ title = 'Follow us on' }: FooterSocialProps) => {
           <FaLinkedinIn size={14} />
         </a>
         <a
-          href="https://www.instagram.com/devappgrids?stkn=MjRweWwyMGk2ODNw"
+          href="https://www.instagram.com/DevAppgrids?stkn=MjRweWwyMGk2ODNw"
           target="_blank"
           rel="noopener noreferrer"
           className="flex h-9 w-9 items-center justify-center rounded-full bg-[#000000] text-white transition hover:bg-red-700 hover:text-white"

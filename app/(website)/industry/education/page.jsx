@@ -5,6 +5,6 @@ export const metadata = {
   description: "An e-learning app development company building apps for schools, academies and trainers: live classes, courses, quizzes and progress tracking.",
   alternates: { canonical: "/industry/education" },
 };
-export default function Devapp() {
+export default function DevApp() {
   return <Elearning />;
 }

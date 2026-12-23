@@ -181,7 +181,7 @@ export default function QuoteModal({ isOpen, onClose }) {
 
                 <div className="mt-6 space-y-2 text-xs sm:text-sm text-red-100">
                   <p>
-                    <span className="font-semibold text-white">Share Details:</span> info@devappgrid.com
+                    <span className="font-semibold text-white">Share Details:</span> info@DevAppgrid.com
                   </p>
                   <p>
                     <span className="font-semibold text-white">Talk To Experts:</span> +1 (866) 978-8570

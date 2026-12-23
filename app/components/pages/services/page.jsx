@@ -280,7 +280,7 @@ export default function Service() {
                 {/* Bottom Image Banner */}
                 <div className="mt-12 w-full">
                     <img
-                        src="/images/get-devapp-service.jpg"
+                        src="/images/get-DevApp-service.jpg"
                         alt="DevApp Grid team working on client projects"
                         className="w-full h-auto object-cover shadow-sm"
                     />
@@ -396,7 +396,7 @@ export default function Service() {
                             <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm md:text-base font-bold text-black">
                                 {/* Email link */}
                                 <a
-                                    href="mailto:info@devappgrid.com"
+                                    href="mailto:info@DevAppgrid.com"
                                     className="inline-flex items-center gap-1.5 transition-colors"
                                 >
                                     <div
@@ -410,7 +410,7 @@ export default function Service() {
                                             WebkitMaskSize: "contain",
                                         }}
                                     ></div>
-                                    <span>info@devappgrid.com</span>
+                                    <span>info@DevAppgrid.com</span>
                                 </a>
 
                                 <span className="text-black font-normal">or</span>

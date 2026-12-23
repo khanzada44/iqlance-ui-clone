@@ -513,7 +513,7 @@ export default function TermsAndConditions() {
 
             <div className="flex items-center gap-3 text-gray-400 mt-3">
               <a
-                href="https://www.facebook.com/devappgrid"
+                href="https://www.facebook.com/DevAppgrid"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gray-800 flex items-center justify-center hover:text-red-500 hover:border-red-500 transition-colors"
@@ -523,7 +523,7 @@ export default function TermsAndConditions() {
               </a>
 
               <a
-                href="https://www.instagram.com/devappgrids?stkn=MjRweWwyMGk2ODNw"
+                href="https://www.instagram.com/DevAppgrids?stkn=MjRweWwyMGk2ODNw"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gray-800 flex items-center justify-center hover:text-red-500 hover:border-red-500 transition-colors"
@@ -533,7 +533,7 @@ export default function TermsAndConditions() {
               </a>
 
               <a
-                href="https://www.linkedin.com/company/devapp-grid"
+                href="https://www.linkedin.com/company/DevApp-grid"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gray-800 flex items-center justify-center hover:text-red-500 hover:border-red-500 transition-colors"

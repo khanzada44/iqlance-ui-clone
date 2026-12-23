@@ -5,6 +5,6 @@ export const metadata = {
   alternates: { canonical: "/solutions/fitness" },
 };
 
-export default function Devapp() {
+export default function DevApp() {
   return <Fitness />;
 }
