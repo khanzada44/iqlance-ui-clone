@@ -17,7 +17,7 @@ const faqSchema = {
   })),
 };
 
-export default function WhyDevApp() {
+export default function WhyDevapp() {
   const [open, setOpen] = useState(-1);
   return (
     <>
@@ -28,7 +28,7 @@ export default function WhyDevApp() {
       <div className="w-full  max-w-7xl mx-auto">
         <div className="mt-2 pt-2">
           <Image
-            src="/images/about/why-DevApp/why-us-header-banner.webp"
+            src="/images/about/why-Devapp/why-us-header-banner.webp"
             alt="Why businesses choose DevApp Grid for app development"
             width={1200}
             height={800}
@@ -201,7 +201,7 @@ export default function WhyDevApp() {
             <div>
 
               <Image
-                src="/images/about/why-DevApp/part-b-whyus.webp"
+                src="/images/about/why-Devapp/part-b-whyus.webp"
                 alt="DevApp Grid team planning a mobile app project"
                 width={1200}
                 height={800}
@@ -242,7 +242,7 @@ export default function WhyDevApp() {
           <div className="flex justify-center">
 
             <Image
-              src="/images/about/why-DevApp/top-company-whyus.webp"
+              src="/images/about/why-Devapp/top-company-whyus.webp"
               alt="DevApp Grid, a leading app development company in the USA"
               width={1200}
               height={800}
@@ -280,7 +280,7 @@ export default function WhyDevApp() {
           {/* Bottom Section Header */}
           <div className="text-center space-y-3">
             <h2 className="text-2xl md:text-3xl font-extrabold text-black px-5">
-              10 Reasons to Choose DevApp Grid
+              10 Reasons to Choose Devapp Grid
             </h2>
             <p className="text-center text-xl text-black mb-6 mt-5 px-5">
               Growth doesn't happen by accident, it happens when the right team is behind the wheel.
@@ -332,7 +332,7 @@ export default function WhyDevApp() {
             <div className="w-full max-w-2xl bg-red-50 border border-red-400 rounded-sm py-4 px-6 mb-8 shadow-xs">
               <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm md:text-base font-bold text-black">
                 <a
-                  href="mailto:info@DevAppgrid.com"
+                  href="mailto:info@Devappgrid.com"
                   className="inline-flex items-center gap-1.5  transition-colors"
                 >
                   <div
@@ -346,7 +346,7 @@ export default function WhyDevApp() {
                       WebkitMaskSize: "contain",
                     }}
                   ></div>
-                  <span>info@DevAppgrid.com</span>
+                  <span>info@Devappgrid.com</span>
                 </a>
 
                 <span className="text-black font-normal">or</span>
