@@ -28,7 +28,7 @@ export default function WhyDevapp() {
       <div className="w-full  max-w-7xl mx-auto">
         <div className="mt-2 pt-2">
           <Image
-            src="/images/about/why-Devapp/why-us-header-banner.webp"
+            src="/images/about/why-devapp/why-us-header-banner.webp"
             alt="Why businesses choose DevApp Grid for app development"
             width={1200}
             height={800}
@@ -201,7 +201,7 @@ export default function WhyDevapp() {
             <div>
 
               <Image
-                src="/images/about/why-Devapp/part-b-whyus.webp"
+                src="/images/about/why-devapp/part-b-whyus.webp"
                 alt="DevApp Grid team planning a mobile app project"
                 width={1200}
                 height={800}
@@ -242,7 +242,7 @@ export default function WhyDevapp() {
           <div className="flex justify-center">
 
             <Image
-              src="/images/about/why-Devapp/top-company-whyus.webp"
+              src="/images/about/why-devapp/top-company-whyus.webp"
               alt="DevApp Grid, a leading app development company in the USA"
               width={1200}
               height={800}
